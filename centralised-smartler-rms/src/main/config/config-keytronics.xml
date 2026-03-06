@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<keytronics-configuration  port="8899">
+	<switch-boards>
+			<board id="1" ip="172.16.0.204" command-address="116"/>
+        	<board id="2" ip="172.16.0.102" command-address="106"/> 		
+        	<board id="3" ip="172.16.0.103" command-address="102"/> 		
+	</switch-boards>
+	
+	<lights-mappings>
+		<light id="1" address="65" board-id="1" dimmable="false"/>
+		<light id="2" address="66" board-id="1" dimmable="false"/>
+		<light id="3" address="67" board-id="1" dimmable="false"/>
+		<light id="4" address="68" board-id="1" dimmable="false"/>
+		<light id="5" address="64" board-id="1" dimmable="false"/>		
+		<light id="6" address="94" board-id="1" dimmable="true"/>
+		<light id="7" address="66" board-id="2" dimmable="false"/>
+		<light id="8" address="67" board-id="2" dimmable="false"/>
+		<light id="9" address="68" board-id="2" dimmable="false"/>
+		<light id="10" address="69" board-id="2" dimmable="false"/>
+		<light id="11" address="70" board-id="2" dimmable="false"/>
+		<light id="12" address="64" board-id="2" dimmable="false"/>	
+				
+		<light id="13" address="65" board-id="3" dimmable="false"/>
+		<light id="14" address="66" board-id="3" dimmable="false"/>
+		<light id="15" address="67" board-id="3" dimmable="false"/>
+		<light id="16" address="68" board-id="3" dimmable="false"/>
+		<light id="17" address="64" board-id="3" dimmable="false"/>
+		
+ 	</lights-mappings>
+
+	<ceiling-fan-mappings>
+		<ceiling-fan  id="18" address="80" low-address="83" mid-address="84" mid-high-address="85" high-address="86" board-id="1"/>   		  
+	</ceiling-fan-mappings>
+	
+	<drapes-mappings>
+		<drape id="11" open-address="71" close-address="72" board-id="1"/>         		  
+	</drapes-mappings>
+	
+	<!--scenes>	
+		
+		<scene id="01">
+			<operation id="01" name="ON"/>
+    		<operation id="02" name="ON"/>  
+			<operation id="03" name="ON"/> 
+    		<operation id="04" name="ON"/>  
+    	</scene>
+		<scene id="02">
+			<operation id="01" name="OFF"/>
+    		<operation id="02" name="OFF"/> 
+			<operation id="03" name="OFF"/>
+    		<operation id="04" name="OFF"/>               
+	    </scene>
+	</scenes-->
+</keytronics-configuration>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<smartler-dynamic-menu>
+	<menus>
+		<menu name="ITC HOTELS" img="" type="0" editable="true">
+			<menu name="2205" img="" type="0" editable="true">
+				<component id="10101" type="LIGHT" camera-ip="none" name="Bathroom Light 01" visible="true"/>
+				<component id="10102" type="LIGHT" camera-ip="none" name="Bathroom Light 02" visible="true"/>
+				<component id="10103" type="LIGHT" camera-ip="none" name="Bathroom Light 03" visible="true"/>
+				<component id="10104" type="LIGHT" camera-ip="none" name="Bathroom Light 04" visible="true"/>
+				
+				<component id="850" type="DRAPE" camera-ip="none" name="Main Curtain" visible="true"/>
+				<component id="851" type="DRAPE" camera-ip="none" name="Sheer Curtain" visible="true"/>
+			</menu>
+		</menu>
+	</menus>
+	<comp-feedback-guide>
+		<comp type="LIGHT" feedback-available="true"/>
+	</comp-feedback-guide>
+</smartler-dynamic-menu>

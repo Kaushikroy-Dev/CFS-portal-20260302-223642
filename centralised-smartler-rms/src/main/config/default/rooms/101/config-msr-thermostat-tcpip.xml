@@ -1,0 +1,10 @@
+<msr-thermostat-tcpip-configuration>
+	<switch-boards>
+		<board id="01" port="8899" ip-address="192.168.82.168" />
+	</switch-boards>
+
+	<thermostat-mappings>
+		<thermostat id="10105" address="01" board-id="01" min-temp="16"
+			max-temp="32" /> <!-- [01-TC-T-16] -->
+	</thermostat-mappings>
+</msr-thermostat-tcpip-configuration>

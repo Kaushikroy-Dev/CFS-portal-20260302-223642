@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<honeywell-inncom-configuration>
+	<switch-boards> 
+		  <board id="01" protocol-id="31" room-id="0000" device-address="00">
+				<port-name>/dev/ttyUSB0</port-name>
+		  </board>
+		  <board id="02" protocol-id="31" room-id="0000" device-address="00">
+				<port-name>/dev/ttyUSB1</port-name>
+		  </board>
+	</switch-boards> 
+	
+	<light-mappings>
+		<light id="00" circuit-no="0" board-id="01"/>              <!-- for master switch -->
+		<light id="01" circuit-no="1" board-id="01"/>
+		<light id="02" circuit-no="2" board-id="01"/>
+		<light id="03" circuit-no="3" board-id="01"/>
+		<light id="04" circuit-no="4" board-id="01"/>
+		<light id="05" circuit-no="5" board-id="01"/>
+		<light id="06" circuit-no="6" board-id="01"/>
+		<light id="07" circuit-no="7" board-id="01"/>
+		<light id="08" circuit-no="8" dimmable="true" board-id="01"/>
+		<light id="09" circuit-no="9" dimmable="true" board-id="01"/>
+	</light-mappings>
+	
+	<thermostat-mappings>
+	    <thermostat id="01" board-id="01"/>
+	    <thermostat id="02" board-id="02"/>
+	</thermostat-mappings>
+	
+	<drape-mappings>
+		<drape id="01" open-circuit-no="1" close-circuit-no="2" board-id="01" />
+		<drape id="02" open-circuit-no="3" close-circuit-no="4" board-id="01" />          		  
+	</drape-mappings>
+	
+	<service-mappings>                         
+		<service id="MUR" circuit-no="33" param1="2" board-id="01"/>              
+		<service id="DND" circuit-no="32" param1="2" board-id="01"/>          		  
+	</service-mappings>
+	
+	<key-card-mapping id="10" board-id="01"  on-attr-value="" off-attr-value="">
+		<key-card operation="ON">
+		    <multi-operation id="CHECKIN"/>
+			<multi-operation id="11"/>
+		</key-card>
+		
+		<key-card operation="OFF">
+			<multi-operation id="12"/>
+		</key-card>
+   </key-card-mapping>
+		
+</honeywell-inncom-configuration>

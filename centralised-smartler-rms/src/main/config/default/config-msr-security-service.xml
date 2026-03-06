@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<msr-security-service-configuration>
+	
+	<port-name>/dev/ttyUSB0</port-name>
+
+	<security-service-mappings>
+		<service type="PANIC" id="1" address="01"/>     
+		<service type="GAS" id="2" address="02"/>    
+    </security-service-mappings>
+		
+</msr-security-service-configuration>

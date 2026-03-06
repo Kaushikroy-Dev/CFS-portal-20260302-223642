@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<daikin-ac-configuration>
+  
+	<thermostat-mappings>
+                <thermostat  id="1"  initial-on-off-status="0" initial-temp="22" initial-fan-speed="1"  initial-swing="1" initial-mode-operation="1" min-temp="18" max-temp="32" irblaster-component-id="100" />
+	</thermostat-mappings>
+</daikin-ac-configuration>
+

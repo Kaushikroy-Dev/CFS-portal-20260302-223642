@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--  This data are from Oberoi Grand Mock Installation -->
+<lutron-tcpip-configuration>
+	<user-id>MSR</user-id>
+	<password>msr@123</password>
+	
+	<switch-boards>
+		<board id="01" ip-address="192.168.1.2" port="23"/>
+	</switch-boards>
+	<scene-mappings>
+		<scene id="1" integration-id="86" component-id="7" operation-id="3" board-id="01"/> <!-- All OFF -->
+		<scene id="2" integration-id="86" component-id="8" operation-id="3" board-id="01"/> <!-- ALL ON -->
+		<scene id="3" integration-id="17" component-id="3" operation-id="3" board-id="01"/>  <!-- Reading left OFF  -->
+		<scene id="4" integration-id="17" component-id="4" operation-id="3" board-id="01"/>  <!-- Reading left ON  -->
+		<scene id="5" integration-id="93" component-id="1" operation-id="3" board-id="01"/>  <!-- wardrobe light ON  -->
+		<scene id="6" integration-id="93" component-id="2" operation-id="3" board-id="01"/>  <!-- wardrobe light Off  -->
+		<scene id="7" integration-id="90" component-id="8" operation-id="3" board-id="01"/> <!-- reading right off -->
+		<scene id="8" integration-id="90" component-id="7" operation-id="3" board-id="01"/> <!-- reading right on -->
+		<scene id="9" integration-id="17" component-id="6" operation-id="3" board-id="01"/>  <!-- night light off -->
+		<scene id="10" integration-id="17" component-id="5" operation-id="3" board-id="01"/>  <!-- night light on  -->
+		<scene id="11" integration-id="17" component-id="1" operation-id="3" board-id="01"/>  <!-- room light off   -->
+		<scene id="12" integration-id="17" component-id="2" operation-id="3" board-id="01"/>  <!-- room light on  -->
+		<scene id="13" integration-id="86" component-id="6" operation-id="3" board-id="01"/> <!-- wc off -->
+		<scene id="14" integration-id="86" component-id="5" operation-id="3" board-id="01"/> <!-- wc on -->
+		<scene id="15" integration-id="92" component-id="8" operation-id="3" board-id="01"/>  <!-- bathroom light off   -->
+		<scene id="16" integration-id="92" component-id="7" operation-id="3" board-id="01"/>  <!-- bathroom light on  -->
+    </scene-mappings>
+	
+	<service-mappings>
+		
+	</service-mappings>
+	
+	<thermostat-mappings>
+		<thermostat id="20" integration-id="88" temp-change-step="0.5" min-temp="18" max-temp="28" board-id="01"
+		on-off-action-number="3" fan-speed-action-number="4" set-temp-action-number="16" 
+		cmd-thermostat-on="4" cmd-thermostat-off="1"
+		ac-fan-status-off="4" ac-fan-status-low="7" ac-fan-status-mid="6" ac-fan-status-high="5"
+		/>
+	</thermostat-mappings>
+	
+	<drape-mappings>
+		<drape id="22" open-integration-id="43" open-component-id="2" open-action-number="3" close-integration-id="43" close-component-id="1" close-action-number="3" stop-integration-id="43" stop-component-id="1" stop-action-number="3" board-id="01"/> <!-- Main Curtain -->
+		<drape id="23" open-integration-id="43" open-component-id="8" open-action-number="3" close-integration-id="43" close-component-id="7" close-action-number="3" stop-integration-id="43" stop-component-id="8" stop-action-number="3" board-id="01"/> <!-- Main Curtain -->
+	</drape-mappings>
+	
+	<light-mappings>
+		
+	</light-mappings>
+	
+    <ceiling-fan-mappings>
+		<ceiling-fan  id="30" integration-id="17" feedback-integration-id="93" operation-id="3" feedback-operation-id="9" speed-up-address="8" speed-down-address="7" off-feedback-address="88" low-feedback-address="87" mid-feedback-address="86" high-feedback-address="85" board-id="01"/>   		  
+	</ceiling-fan-mappings>
+
+</lutron-tcpip-configuration>
+

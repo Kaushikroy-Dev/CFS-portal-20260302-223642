@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smartler-configuration smartler-ip="192.168.1.15">
+    <controllers>
+        <cbus-controller enable="true">
+            <light enable="true"/>
+            <drape enable="false"/>
+            <door enable="false"/>
+            <ceiling-fan enable="false"/>
+        </cbus-controller>
+        
+        <knx-tcp-controller enable="false">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <door enable="false"/>
+            <thermostat enable="false"/>
+	    <key-card enable="false"/>                                                                                                   	
+	   <service enable="false"></service>
+        </knx-tcp-controller>
+        
+        <coolmaster-controller enable="false">
+            <air-condition enable="false"/>
+        </coolmaster-controller>
+        
+        <ir-blaster-controller enable="true"/>
+        
+        <smart-switch-controller enable="true">
+               <light enable="true"/>
+               <scene enable="true"/>
+               <door enable="true"/>
+               <drape enable="false"/>
+	       <service enable="true"/>
+               <key-card enable="true"/>
+          </smart-switch-controller>
+        
+          <keytronics-controller enable="false">
+                <light enable="false"/>
+                <drape enable="false"/>
+                <ceiling-fan enable="false"/>
+          </keytronics-controller>
+        
+          <honeywell-inncom-controller enable="false">
+                <light enable="false"/>
+                <drape enable="false"/>
+                <dnd enable="false"/>
+                <mur enable="false"/>
+                <thermostat enable="false"/>
+           </honeywell-inncom-controller>
+        
+           <leo-controller enable="false">
+                <light enable="false"/>
+                <drape enable="false"/>
+                <air-condition enable="false"/>
+                <scene enable="false"/>
+                <dnd enable="false"/>
+                <mur enable="false"/>
+                <laundry enable="false"/>
+           </leo-controller>
+        
+           <kolors-controller enable="false">
+                <light enable="false"/>
+                <ceiling-fan enable="false"/>
+                <drape enable="false"/>
+           </kolors-controller>
+        
+           <ringer-controller enable="false"/>
+        
+           <msr-thermostat-controller enable="false">
+                <air-condition enable="false"/>
+           </msr-thermostat-controller>
+
+	<msr-thermostat-tcpip-controller enable="true">
+            <air-condition enable="true"/>
+        </msr-thermostat-tcpip-controller>
+        
+           <msr-vallay-service-controller enable="false">
+               <service  enable="false"/>
+           </msr-vallay-service-controller>
+	
+	       <secondary-tcp-device-controller enable="false" />
+	
+          <smart-switch-serial-controller enable="false">
+	      <light enable="false"/>
+	      <door enable="false"/>
+	  </smart-switch-serial-controller>
+	     
+	 <pamba-controller enable="false">
+            <light enable="false"/>
+            <air-condition enable="false"/>
+            <scene enable="false"/>
+            <service enable="false"/>
+	    <door enable="false"/>
+	    <key-card enable="false"/>
+         </pamba-controller>
+         
+        <hrc-controller enable="false">
+            <light enable="false"/>
+            <air-condition enable="false"/>
+	    <service enable="false"/>
+	    <scene enable="false"/>
+        </hrc-controller>
+         
+    </controllers>
+	<!--
+	<multi-operation-mappings>
+			
+                <multi-operation id="823401"> 
+	                <operation id="500" component="IR_BLASTER" name="TV_SLAVE_POWER_ON" initial-delay-ms="300"/>
+                	<operation id="501" component="IR_BLASTER" name="TV_SLAVE_POWER_ON" initial-delay-ms="300"/>
+               	</multi-operation>
+
+               <multi-operation id="823402"> 
+	                <operation id="500" component="IR_BLASTER" name="TV_SLAVE_POWER_OFF" initial-delay-ms="300"/>
+        	        <operation id="501" component="IR_BLASTER" name="TV_SLAVE_POWER_OFF" initial-delay-ms="300"/>
+                </multi-operation>  
+
+		<multi-operation id="8231001"> 	
+			<operation id="823301" component="SCENE" initial-delay-ms="300"/>
+                        <operation id="500" component="IR_BLASTER" name="TV_SLAVE_POWER_OFF" initial-delay-ms="300"/>
+                        <operation id="501" component="IR_BLASTER" name="TV_SLAVE_POWER_OFF" initial-delay-ms="300"/>
+                </multi-operation>		
+
+                <multi-operation id="8231002">
+                        <operation id="823303" component="SCENE" initial-delay-ms="300"/>
+                        <operation id="500" component="IR_BLASTER" name="TV_SLAVE_POWER_ON" initial-delay-ms="300"/>
+                        <operation id="501" component="IR_BLASTER" name="TV_SLAVE_POWER_ON" initial-delay-ms="300"/>
+                </multi-operation>
+	
+       </multi-operation-mappings>
+	-->
+</smartler-configuration>

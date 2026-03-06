@@ -1,0 +1,69 @@
+server:
+  port: 8081  # Override if in use: -Dserver.port=8082 or SERVER_PORT=8082
+  tomcat:
+    basedir: ./target/tomcat
+  servlet:
+    session:
+      tracking-modes: cookie
+
+spring:
+  application:
+    name: admin-portal
+  thymeleaf:
+    cache: false   # disable template cache so HTML changes are hot-reloaded
+  datasource:
+    url: jdbc:mysql://localhost:3306/admin_portal?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQLDialect
+        format_sql: true
+    open-in-view: false
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    validate-on-migrate: false
+# Property-wide RMS config (config-smartler.xml). Override smartler.location.config.dir or set full path for local dev.
+smartler:
+  location:
+    config:
+      dir: /Users/kaushik/Desktop/CFS/config/
+  config:
+    xml:
+      path: ${smartler.location.config.dir}config-smartler.xml
+
+# Custom app settings
+app:
+  otp:
+    expiry-minutes: 5
+    length: 6
+    # Keep empty for real OTP flow (email API). Set only for local debugging.
+    static-code: ${APP_OTP_STATIC_CODE:}
+  email-api:
+    url: ${EMAIL_API_URL:https://zenithhub.msrlimited.com/post/email}
+    fallback-url: ${EMAIL_API_FALLBACK_URL:}
+    email-type: ${EMAIL_API_TYPE:CFS_TFA}
+    from-email: ${EMAIL_API_FROM:noreply@zenith.com}
+    sender-personilised-name: ${EMAIL_API_SENDER_NAME:CFA Team}
+    subject: ${EMAIL_API_SUBJECT:Your Admin Portal OTP}
+    hub-registration-id: ${EMAIL_API_HUB_REGISTRATION_ID:}
+    connect-timeout-ms: ${EMAIL_API_CONNECT_TIMEOUT_MS:3000}
+    read-timeout-ms: ${EMAIL_API_READ_TIMEOUT_MS:5000}
+    max-attempts: ${EMAIL_API_MAX_ATTEMPTS:2}
+    retry-delay-ms: ${EMAIL_API_RETRY_DELAY_MS:300}
+    error-body-log-max-chars: ${EMAIL_API_ERROR_BODY_LOG_MAX_CHARS:500}
+    log-otp-code: ${EMAIL_API_LOG_OTP_CODE:true}
+
+logging:
+  level:
+    com.msr.smartler.adminportal: INFO
+    org.springframework.security: WARN

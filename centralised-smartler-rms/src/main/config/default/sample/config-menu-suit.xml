@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<smartler-dynamic-menu>
+<menus>
+    <menu name="Presidential Room" img="" type="0" editable="true">
+        <menu name="Dinning Room &amp; BAR" img="" type="0" editable="true">
+            <component id="21" type="LIGHT" subType="DIM" camera-ip="none" name="Window and Bar" visible="true"/>
+            <component id="22" type="LIGHT" subType="DIM" camera-ip="none" name="Dining Center Ceiling" visible="true"/>
+            <component id="23" type="LIGHT" subType="DIM" camera-ip="none" name="TV Spot Light" visible="true"/>
+            <component id="24" type="LIGHT" subType="DIM" camera-ip="none" name="Cove Light" visible="true"/>
+            <component id="26" type="LIGHT" camera-ip="none" name="Decorative Light" visible="true"/>
+            <component id="28" type="LIGHT" subType="DIM" camera-ip="none" name="Bar Counter Ceiling" visible="true"/>
+            <component id="105" type="AIR_CONDITION" camera-ip="none" name="Dinning AC" visible="true"/>
+            <component id="500" type="MULTI_OPT" camera-ip="none" name="Bright" visible="true"/>
+            <component id="501" type="MULTI_OPT" camera-ip="none" name="Good Night" visible="true"/>
+            <component id="1100" type="IR_BLASTER" subType="Tv" camera-ip="none" name="IR TV" visible="false"/>
+        </menu>
+        <menu name="Living Room" img="" type="0" editable="true">
+            <component id="1" type="LIGHT" subType="DIM" camera-ip="none" name="Decorative" visible="true"/>
+            <component id="2" type="LIGHT" subType="DIM" camera-ip="none" name="Ceiling Light" visible="true"/>
+            <component id="3" type="LIGHT" subType="DIM" camera-ip="none" name="Cove" visible="true"/>
+            <component id="4" type="LIGHT" subType="DIM" camera-ip="none" name="Side Corridor Ceiling" visible="true"/>
+            <component id="5" type="LIGHT" subType="DIM" camera-ip="none" name="Display Shelf" visible="true"/>
+            <component id="50" type="LIGHT" subType="DIM" camera-ip="none" name="Decorative 1 Light" visible="true"/>
+	        <component id="104" type="AIR_CONDITION" camera-ip="none" name="AC" visible="true"/>
+            <component id="122" type="CAMERA" subType="CAMERA_AND_DOOR" camera-ip="http://10.172.67.100:8080/?action=stream" name="Cam" visible="true"/>
+            <component id="510" type="MULTI_OPT" camera-ip="none" name="Bright" visible="true"/>
+            <component id="511" type="MULTI_OPT" camera-ip="none" name="Good Night" visible="true"/>
+            <component id="300" type="IR_BLASTER" subType="Tv" camera-ip="none" name="IR TV" visible="false"/>
+
+        </menu>
+        <menu name="Bedroom" img="" type="0" editable="true">
+            <component id="40" type="LIGHT" subType="DIM" camera-ip="none" name="Decorative Light" visible="false"/>
+            <component id="41" type="LIGHT" subType="DIM" camera-ip="none" name="Wallscone Light" visible="true"/>
+            <component id="42" type="LIGHT" subType="DIM" camera-ip="none" name="Window Side Light" visible="true"/>
+            <component id="43" type="LIGHT" subType="DIM" camera-ip="none" name="Centre Ceiling" visible="true"/>
+            <component id="44" type="LIGHT" subType="DIM" camera-ip="none" name="Reading Left Light" visible="true"/>
+            <component id="45" type="LIGHT" subType="DIM" camera-ip="none" name="Reading Right Light" visible="true"/>
+            <component id="46" type="LIGHT" subType="DIM" camera-ip="none" name="Cove Light" visible="true"/>
+            <component id="47" type="LIGHT" subType="DIM" camera-ip="none" name="Entrance Light" visible="true"/>
+            <component id="101" type="AIR_CONDITION" camera-ip="none" name="Bedroom Ac" visible="true"/>
+            <component id="520" type="MULTI_OPT" camera-ip="none" name="Bright" visible="true"/>
+            <component id="521" type="MULTI_OPT" camera-ip="none" name="Good Night" visible="true"/>
+            <component id="122" type="CAMERA" subType="CAMERA_AND_DOOR" camera-ip="http://10.172.67.100:8080/?action=stream" name="Cam" visible="true"/>
+            <component id="200" type="IR_BLASTER" subType="Tv" camera-ip="none" name="IR TV" visible="false"/>
+        </menu>
+        <menu name="Study Room" img="" type="0" editable="true">
+            <component id="15" type="LIGHT" subType="DIM" camera-ip="none" name="Decorative" visible="true"/>
+            <component id="16" type="LIGHT" subType="DIM" camera-ip="none" name="Entrance Light" visible="true"/>
+            <component id="17" type="LIGHT" subType="DIM" camera-ip="none" name="Ceiling Light" visible="true"/>
+            <component id="18" type="LIGHT" subType="DIM" camera-ip="none" name="Cove Light" visible="true"/>
+            <component id="19" type="LIGHT" subType="DIM" camera-ip="none" name="Book Shelf Light" visible="true"/>
+            <component id="103" type="AIR_CONDITION" camera-ip="none" name="Study Room Ac" visible="true"/>
+            <component id="530" type="MULTI_OPT" camera-ip="none" name="Bright" visible="true"/>
+            <component id="531" type="MULTI_OPT" camera-ip="none" name="Good Night" visible="true"/>
+            <component id="500" type="IR_BLASTER" subType="Tv" camera-ip="none" name="IR TV" visible="false"/>
+        </menu>
+
+
+        <menu name="GYM" img="" type="0" editable="true">
+            <component id="7" type="LIGHT"  camera-ip="none" name="Ceiling" visible="true"/>
+            <component id="8" type="LIGHT"  camera-ip="none" name="Cove" visible="true"/>
+            <component id="9" type="LIGHT"  camera-ip="none" name="GYM Entrance Light" visible="true"/>
+	        <component id="107" type="AIR_CONDITION" camera-ip="none" name="FCU-1" visible="true"/>
+            <component id="540" type="MULTI_OPT" camera-ip="none" name="Bright" visible="true"/>
+            <component id="541" type="MULTI_OPT" camera-ip="none" name="Good Night" visible="true"/>
+        </menu>
+
+
+        <menu name="Cigar Room" img="" type="0" editable="true">
+	      <component id="20" type="LIGHT" subType="DIM" camera-ip="none" name="Entrance" visible="true"/>
+	      <component id="120" type="LIGHT" subType="DIM" camera-ip="none" name="Cove Light" visible="true"/>
+	      <component id="121" type="LIGHT" subType="DIM" camera-ip="none" name="Side Light" visible="true"/>
+	      <component id="123" type="LIGHT" subType="DIM" camera-ip="none" name="Centre Ceiling" visible="true"/>
+	      <component id="124" type="LIGHT" subType="DIM" camera-ip="none" name="Wall Ceiling" visible="true"/>
+	      <component id="125" type="LIGHT" subType="DIM" camera-ip="none" name="Window Ceiling" visible="true"/>
+	      <component id="126" type="LIGHT" subType="DIM" camera-ip="none" name="Window Ceiling 1" visible="false"/>
+	      <component id="102" type="AIR_CONDITION" camera-ip="none" name="Cigar Ac" visible="true"/>
+          <component id="550" type="MULTI_OPT" camera-ip="none" name="Bright" visible="true"/>
+          <component id="551" type="MULTI_OPT" camera-ip="none" name="Good Night" visible="true"/>
+          <component id="400" type="IR_BLASTER" subType="Tv" camera-ip="none" name="IR TV" visible="false"/>
+        </menu>
+
+        <menu name="Bathroom" img="" type="0" editable="true">
+            <component id="10" type="LIGHT" subType="DIM" camera-ip="none" name="Ceiling" visible="true"/>
+            <component id="11" type="LIGHT" subType="DIM" camera-ip="none" name="Entrance Celling" visible="true"/>
+            <component id="12" type="LIGHT" subType="DIM" camera-ip="none" name="Window Cove" visible="true"/>
+            <component id="13" type="LIGHT" subType="DIM" camera-ip="none" name="Shower Light" visible="true"/>
+            <component id="30" type="LIGHT" subType="DIM" camera-ip="none" name="Decorative" visible="true"/>
+	        <component id="100" type="AIR_CONDITION" camera-ip="none" name="FCU-1" visible="true"/>
+            <component id="560" type="MULTI_OPT" camera-ip="none" name="Bright" visible="true"/>
+            <component id="561" type="MULTI_OPT" camera-ip="none" name="Good Night" visible="true"/>
+        </menu>
+        <menu name="Wardrobe" img="" type="0" editable="true">
+            <component id="31" type="LIGHT" subType="DIM" camera-ip="none" name="Recirculation Decorative" visible="true"/>
+            <component id="32" type="LIGHT" subType="DIM" camera-ip="none" name="Cove Light" visible="true"/>
+            <component id="33" type="LIGHT" subType="DIM" camera-ip="none" name="Centre Ceiling Light" visible="true"/>
+            <component id="34" type="LIGHT" subType="DIM" camera-ip="none" name="Entrance Ceiling" visible="true"/>
+            <component id="35" type="LIGHT" subType="DIM" camera-ip="none" name="Inside Centre" visible="true"/>
+            <component id="37" type="LIGHT"  camera-ip="none" name="Magnet Left Light" visible="true"/>
+            <component id="38" type="LIGHT"  camera-ip="none" name="Magnet Right Light" visible="true"/>
+            <component id="39" type="LIGHT"  camera-ip="none" name="Back Entrance Light" visible="true"/>
+            <component id="570" type="MULTI_OPT" camera-ip="none" name="Bright" visible="true"/>
+            <component id="571" type="MULTI_OPT" camera-ip="none" name="Good Night" visible="true"/>
+        </menu>
+	</menu>	
+	<menu name="Utility" type="2" editable="false">
+		<component id="DND" type="SERVICE" subType="DND" name="Do Not Disturb" visible="true"/>
+		<component id="MUR" type="SERVICE" subType="MUR" name="Make Your Room" visible="true"/>
+        <component id="GLOBAL-MASTER-ON" type="MULTI_OPT" master-type="master-on" name="MASTER-ON" visible="true"/>
+        <component id="GLOBAL-MASTER-OFF" type="MULTI_OPT" master-type="master-off" name="MASTER-OFF" visible="true"/>
+	</menu>
+</menus>
+<comp-feedback-guide>
+            <comp type="LIGHT" feedback-available="true" />
+            <comp type="DRAPE" feedback-available="false" />
+            <comp type="CEILING_FAN" feedback-available="true" />
+            <comp type="AIR_CONDITION" feedback-available="true" />
+            <comp type="MULTI-OPT" feedback-available="false" />
+            <comp type="SCENE" feedback-available="false" />
+            <comp type="DOOR" feedback-available="true" />
+            <comp type="IR_BLASTER" feedback-available="false" />
+            <comp type="SECURITY-SERVICE" feedback-available="true" />
+            <comp type="CAMERA" feedback-available="true" />
+            <comp type="SERVICE" item-wise-availability="true">
+               <item id="DND" feedback-available="true"/>
+               <item id="MUR" feedback-available="true"/>
+               <item id="GLOBAL-MASTER-ON" feedback-available="false"/>
+               <item id="GLOBAL-MASTER-OFF" feedback-available="false"/>
+               <item id="LAUNDRY" feedback-available="false"/>
+               <item id="SERVICE" feedback-available="false"/>
+               <item id="IGNORE-BELL" feedback-available="true"/>
+               <item id="DOORBELL" feedback-available="true"/>
+           </comp>
+        </comp-feedback-guide>
+</smartler-dynamic-menu>

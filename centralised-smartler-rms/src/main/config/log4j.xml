@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/base.xml"/>
+    
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<encoder>
+			<pattern>%d %-5level %logger{35} - %msg%n</pattern>
+		</encoder>
+		
+		<file>/var/log/smartler/server.log</file>
+		
+		<rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
+			<fileNamePattern>/var/log/smartler/dump/server.log.%d{yyyy-MM-dd}.gz</fileNamePattern>				
+			<maxHistory>90</maxHistory>
+			<cleanHistoryOnStart>true</cleanHistoryOnStart>
+		</rollingPolicy>
+	</appender> 
+	
+	<appender name="ACTIVITY" class="ch.qos.logback.core.rolling.RollingFileAppender">
+		<encoder>
+			<pattern>%d %-4p %m%n</pattern>
+		</encoder>
+		
+		<file>/var/log/smartler/activity.log</file>
+		
+		<rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">			
+			<fileNamePattern>/var/log/smartler/dump/activity.log.%d{yyyy-MM-dd}.gz</fileNamePattern>	
+			<maxHistory>90</maxHistory>
+			<cleanHistoryOnStart>true</cleanHistoryOnStart>
+		</rollingPolicy>
+	</appender>
+        
+    <logger name="com.msr.smartler.log" level="INFO" additivity="false">
+        <appender-ref ref="ACTIVITY"/>       
+    </logger>
+    
+    <logger name="com.msr.smartler" level="INFO" additivity="false">        
+        <appender-ref ref="FILE"/>
+    </logger>
+    <logger name="org.springframework" level="INFO" additivity="false">        
+        <appender-ref ref="FILE"/>
+    </logger>
+    
+</configuration>

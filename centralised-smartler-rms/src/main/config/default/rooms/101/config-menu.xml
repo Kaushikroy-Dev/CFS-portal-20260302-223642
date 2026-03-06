@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<smartler-dynamic-menu>
+	<menus>
+		<menu name="ITC HOTELS" img="" type="0" editable="true">
+			<menu name="2205" img="" type="0" editable="true">
+				<component id="10101" type="LIGHT" camera-ip="none"
+					name="MasterBed Right" visible="true" />
+				<component id="10102" type="LIGHT" camera-ip="none"
+					name="MasterBed Left" visible="true" />
+				<component id="10104" type="LIGHT" camera-ip="none"
+					name="Closet Light" visible="true" />
+				<component id="10105" type="AIR_CONDITION" camera-ip="none"
+					name="AC" visible="true" active-off="true" />
+
+				<component id="10121" type="CAMERA" subType="CAMERA_AND_DOOR"
+					camera-ip="http://192.168.82.225:8080/?action=stream"
+					name="Cam" visible="true" />
+				<component id="101998" type="SCENE" name="Scene101-1"
+					visible="true" />
+				<component id="101999" type="SCENE" name="Scene101-2"
+					visible="true" />
+			</menu>
+		</menu>
+		<menu name="Utility" type="2" editable="false">
+			<component id="DND" type="SERVICE" subType="DND"
+				name="Do Not Disturb" visible="true" />
+			<component id="MUR" type="SERVICE" subType="MUR"
+				name="Make Your Room" visible="true" />
+			<component id="DOORBELL" type="SERVICE" subType="DOORBELL"
+				visible="true" feedback-disable="true" />
+			<component id="IGNORE-BELL" type="SERVICE" subType="IGNORE-BELL"
+				visible="true" />
+			<!--
+                                <component id="GLOBAL-MASTER-ON" type="MULTI_OPT" master-type="master-on"
+			name="MASTER-ON" visible="true" feedback-disable="true"/>
+                                <component id="GLOBAL-MASTER-OFF" type="MULTI_OPT" master-type="master-off"
+			name="MASTER-OFF" visible="true" feedback-disable="true"/>
+                                -->
+			<component id="GLOBAL-MASTER-ON" type="SCENE"
+				master-type="master-on" name="MASTER-ON" visible="true"
+				feedback-disable="true" />
+			<component id="GLOBAL-MASTER-OFF" type="SCENE"
+				master-type="master-off" name="MASTER-OFF" visible="true"
+				feedback-disable="true" />
+		</menu>
+	</menus>
+	<comp-feedback-guide>
+		<comp type="LIGHT" feedback-available="true" />
+	</comp-feedback-guide>
+</smartler-dynamic-menu>
+

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cbus-configuration>
+	
+	<port-name>/dev/ttyUSB0</port-name>
+	<application-address>38</application-address>
+	
+    <light-mappings type-id="05">
+		<light id="01" relay-no="00" ramp-level="000A"/>
+        <light id="02" relay-no="02" ramp-level="0002"/>
+        <light id="03" relay-no="03" ramp-level="0002"/>		  
+	</light-mappings>
+	
+	<drape-mappings type-id="05">
+		<drape id="01" relay-no="01"/>          		  
+	</drape-mappings>
+	
+	<door-mappings type-id="05">
+		<door  id="01" relay-no="12" />          		  
+	</door-mappings>
+	
+	<ceiling-fan-mappings type-id="05">
+		<ceiling-fan  id="01" relay-no="04" low-speed="34" mid-speed="67"/>          		  
+	</ceiling-fan-mappings>
+		
+</cbus-configuration>

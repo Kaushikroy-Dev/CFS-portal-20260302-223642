@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Maven / Java (any depth)
+**/target/
+*.class
+*.jar
+*.war
+
+# Node
+**/node_modules/
+
+# Logs
+*.log

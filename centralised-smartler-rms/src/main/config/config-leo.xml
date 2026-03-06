@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<leo-configuration>
+	<port-name>/dev/ttyUSB0</port-name>
+	
+	<!-- Feedback Mappings section should not be modified through toolkit. Any change in this section to be done manually -->
+	<feedback-mappings>
+		<!-- Services  -->
+		<feed-back switch-id="01" byte-pos="4" bit-pos="2" bit-length="1" />	<!-- DND -->
+		<feed-back switch-id="02" byte-pos="4" bit-pos="3" bit-length="1" />	<!-- Service -->
+		<feed-back switch-id="03" byte-pos="4" bit-pos="4" bit-length="1" />	<!-- Laundry -->
+
+		<!-- Living Room Light -->
+		<feed-back switch-id="04" byte-pos="5" bit-pos="0" bit-length="1" />
+		<feed-back switch-id="05" byte-pos="5" bit-pos="1" bit-length="1" />
+		<feed-back switch-id="06" byte-pos="5" bit-pos="2" bit-length="1" />
+		<feed-back switch-id="07" byte-pos="5" bit-pos="3" bit-length="1" />
+		<feed-back switch-id="08" byte-pos="5" bit-pos="6" bit-length="1" />
+		<feed-back switch-id="09" byte-pos="5" bit-pos="5" bit-length="1" />
+		<feed-back switch-id="10" byte-pos="4" bit-pos="1" bit-length="1" />
+		<feed-back switch-id="11" byte-pos="4" bit-pos="0" bit-length="1" />
+		<feed-back switch-id="16" byte-pos="5" bit-pos="7" bit-length="1" />
+		<feed-back switch-id="17" byte-pos="5" bit-pos="4" bit-length="1" />
+
+		<!--Master Bed Room Light -->
+		<feed-back switch-id="21" byte-pos="9" bit-pos="0" bit-length="1" />
+		<feed-back switch-id="22" byte-pos="9" bit-pos="1" bit-length="1" />
+		<feed-back switch-id="23" byte-pos="9" bit-pos="2" bit-length="1" />
+		<feed-back switch-id="24" byte-pos="9" bit-pos="3" bit-length="1" />
+		<feed-back switch-id="25" byte-pos="9" bit-pos="5" bit-length="1" />
+		<feed-back switch-id="26" byte-pos="9" bit-pos="6" bit-length="1" />
+		<feed-back switch-id="27" byte-pos="9" bit-pos="7" bit-length="1" />
+		<feed-back switch-id="28" byte-pos="8" bit-pos="0" bit-length="1" />
+		<feed-back switch-id="33" byte-pos="8" bit-pos="8" bit-length="1" /> <!-- this value is not available-->
+		<feed-back switch-id="34" byte-pos="9" bit-pos="4" bit-length="1" />		
+		
+
+		<!--Guest Bed Room Light -->
+		<feed-back switch-id="41" byte-pos="13" bit-pos="0" bit-length="1" />
+		<feed-back switch-id="42" byte-pos="13" bit-pos="1" bit-length="1" />
+		<feed-back switch-id="43" byte-pos="13" bit-pos="2" bit-length="1" />
+		<feed-back switch-id="44" byte-pos="13" bit-pos="3" bit-length="1" />
+		<feed-back switch-id="45" byte-pos="13" bit-pos="5" bit-length="1" />
+		<feed-back switch-id="46" byte-pos="13" bit-pos="6" bit-length="1" />
+		<feed-back switch-id="47" byte-pos="13" bit-pos="7" bit-length="1" />
+		<feed-back switch-id="48" byte-pos="12" bit-pos="0" bit-length="1" />
+		<feed-back switch-id="53" byte-pos="12" bit-pos="8" bit-length="1" /> <!-- this value is not available-->
+		<feed-back switch-id="54" byte-pos="13" bit-pos="4" bit-length="1" />		
+
+		<!--Air-condition-->
+		<feed-back switch-id="61" byte-pos="2" bit-pos="0" bit-length="2" temp-bit-pos="2" temp-bit-len="6"/>
+		<feed-back switch-id="63" byte-pos="7" bit-pos="0" bit-length="2" temp-bit-pos="2" temp-bit-len="6"/>
+		<feed-back switch-id="65" byte-pos="11" bit-pos="0" bit-length="2" temp-bit-pos="2" temp-bit-len="6"/>
+		
+		<!-- Mood / Scene -->
+		<feed-back switch-id="29" byte-pos="8" bit-pos="1" bit-length="1" />		
+		<feed-back switch-id="49" byte-pos="12" bit-pos="1" bit-length="1" />		
+		
+	</feedback-mappings>
+
+	<light-mappings>
+		<!-- Living Room -->
+		<light id="1" port-id="01" switch-id="04" toggle="true"/>              <!-- for L1.LIVING switch -->
+		<light id="2" port-id="01" switch-id="05" toggle="true"/>              <!-- for L2.LIVING switch -->
+		<light id="3" port-id="01" switch-id="06" toggle="true"/>              <!-- for L3.LIVING switch -->
+		<light id="4" port-id="01" switch-id="07" toggle="true"/>              <!-- for L4.LIVING switch -->
+		<light id="5" port-id="01" switch-id="08" toggle="true"/>              <!-- for L1.DRESS switch -->
+		<light id="6" port-id="01" switch-id="09" toggle="true"/>              <!-- for L2.DRESS switch -->
+		<light id="7" port-id="01" switch-id="10" toggle="true"/>              <!-- for BATH switch -->
+		<light id="8" port-id="01" switch-id="11" toggle="true"/>              <!-- for MIRROR switch -->
+		<light id="9" port-id="01" switch-id="16" toggle="true"/>              <!-- for MASTER DRESS switch -->
+		<light id="10" port-id="01" switch-id="17" toggle="true"/>             <!-- for MASTER switch -->
+		
+		<!-- Master Bed Room -->
+		<light id="16" port-id="02" switch-id="21" toggle="true"/>              <!-- for LEFT BED switch -->
+		<light id="17" port-id="02" switch-id="22" toggle="true"/>              <!-- for RIGHT BED switch -->
+		<light id="18" port-id="02" switch-id="23" toggle="true"/>              <!-- for NIGHT switch -->
+		<light id="19" port-id="02" switch-id="24" toggle="true"/>              <!-- for VESTIBULE switch -->
+		<light id="20" port-id="02" switch-id="25" toggle="true"/>              <!-- for L2.DRESS switch -->
+		<light id="21" port-id="02" switch-id="26" toggle="true"/>              <!-- for L1.DRESS switch -->
+		<light id="22" port-id="02" switch-id="27" toggle="true"/>              <!-- for BATH switch -->
+		<light id="23" port-id="02" switch-id="28" toggle="true"/>              <!-- for MIRROR switch -->
+		<light id="24" port-id="02" switch-id="33" toggle="true"/>              <!-- for MASTER DRESS switch -->
+		<light id="25" port-id="02" switch-id="34" toggle="true"/>             	<!-- for MASTER switch -->
+
+		<!--Guest Bed Room -->
+		<light id="30" port-id="03" switch-id="41" toggle="true"/>              <!-- for LEFT BED switch -->
+		<light id="31" port-id="03" switch-id="42" toggle="true"/>              <!-- for RIGHT BED switch -->
+		<light id="32" port-id="03" switch-id="43" toggle="true"/>              <!-- for NIGHT switch -->
+		<light id="33" port-id="03" switch-id="44" toggle="true"/>              <!-- for VESTIBULE switch -->
+		<light id="34" port-id="03" switch-id="45" toggle="true"/>              <!-- for L2.DRESS switch -->
+		<light id="35" port-id="03" switch-id="46" toggle="true"/>              <!-- for L1.DRESS switch -->
+		<light id="36" port-id="03" switch-id="47" toggle="true"/>              <!-- for BATH switch -->
+		<light id="37" port-id="03" switch-id="48" toggle="true"/>              <!-- for MIRROR switch -->
+		<light id="38" port-id="03" switch-id="53" toggle="true"/>              <!-- for MASTER DRESS switch -->
+		<light id="39" port-id="03" switch-id="54" toggle="true"/>             	<!-- for MASTER switch -->
+	
+	</light-mappings>	
+	
+	<drape-mappings>
+		
+		<!-- Living Room -->
+		<drape id="11" port-id="01" switch-id="12" />							<!-- for Living Rm Drape-1 switch -->
+		<drape id="12" port-id="01" switch-id="13" />          		  			<!-- for Living Rm Drape-2 switch -->
+		<drape id="13" port-id="01" switch-id="14" />          		  			<!-- for Living Rm Drape-3 switch -->
+		<drape id="14" port-id="01" switch-id="15" />          		  			<!-- for Living Rm Drape-4 switch -->
+		
+		<!-- Master Bed Room -->
+		<drape id="26" port-id="02" switch-id="30" />							<!-- for Master Rm Drape-1 switch -->
+		<drape id="27" port-id="02" switch-id="31" />          		  			<!-- for Master Rm Drape-2 switch -->
+		<drape id="28" port-id="02" switch-id="32" />          		  			<!-- for Master Rm Drape-3 switch -->
+		
+		<!--Guest Bed Room -->
+		<drape id="40" port-id="03" switch-id="50" />							<!-- for Guest Rm Drape-1 switch -->
+		<drape id="41" port-id="03" switch-id="51" />          		  			<!-- for Guest Rm Drape-2 switch -->
+		<drape id="42" port-id="03" switch-id="52" />          		  			<!-- for Guest Rm Drape-3 switch -->
+	</drape-mappings>
+	
+	<air-condition-mappings>
+	    <air-condition id="15" port-id="01" switch-id="61" temp-set-id="60" />	<!-- for Living AC switch -->
+	    <air-condition id="29" port-id="02" switch-id="63" temp-set-id="62" />	<!-- for Master Bed AC switch -->
+	    <air-condition id="43" port-id="03" switch-id="65" temp-set-id="64" />	<!-- for Guest AC switch -->
+	</air-condition-mappings>
+	<scene-mappings>
+		<scene id="51" port-id="02" switch-id="29" />	  						<!-- for Master Room Mood switch -->
+		<scene id="52" port-id="03" switch-id="49" />	  						<!-- for Guest Room Mood switch -->
+	</scene-mappings>
+	
+</leo-configuration>

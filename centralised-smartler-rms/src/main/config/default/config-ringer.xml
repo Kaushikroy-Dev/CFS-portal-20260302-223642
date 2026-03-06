@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ringer-configuration>
+    <serial-baudrate>9600</serial-baudrate>
+    <ringer-mappings>
+		<!-- MSR Ringer -->
+		<!--
+		<ringer id="201" tv-mute-command="[01:TV_MUTE]" tv-unmute-command="[01:TV_UNMUTE]" irblaster-component-id="100" >
+			<port-name>/dev/ttyUSB0</port-name>
+		</ringer>
+		 -->
+		<!-- Digivalet Ringer -->
+		<ringer id="201" tv-mute-command="onhk" tv-unmute-command="ofhk" irblaster-component-id="100">
+			<port-name>/dev/ttyUSB0</port-name>
+		</ringer>
+	</ringer-mappings>
+</ringer-configuration>

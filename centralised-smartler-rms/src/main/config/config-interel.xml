@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<interel-configuration  serial-baudrate="115200" connection-availability-check-interval-sec="10" >
+	<!-- read-reg-address="03"  and write-reg-address="10" - to be hardcoded in code -->	
+	<switch-boards> 		
+		<board id="01" rcu-address="FF" modbus-address="00" feedback-start-address="5" feedback-count="16">
+			<primary-port-name>/dev/ttyUSB1</primary-port-name>
+			<secondary-port-name>/dev/ttyUSB0</secondary-port-name>			
+		</board>
+	</switch-boards>
+	
+	<lights-mappings>
+		<light id="1" address="12" board-id="01"/>      
+		<light id="2" address="13" board-id="01"/>      
+		<light id="3" address="15" board-id="01"/>  
+		<light id="4" address="16" board-id="01"/>						
+		<light id="5" address="18" board-id="01"/>
+		<light id="6" address="19" board-id="01"/>		
+		<light id="7" address="20" board-id="01"/>
+		<!--
+		<light id="8" address="11" board-id="01"/>
+		<light id="9" address="17" board-id="01"/>
+		-->
+	</lights-mappings>
+	
+	<drape-mappings>
+		<drape id="11" open-close-address="14" stop-address="?" board-id="01"/>      		  
+		<!--<drape id="12" open-close-address="14" stop-address="?" board-id="01"/>-->
+	</drape-mappings> 
+	
+	<thermostat-mappings>
+		    
+		    <thermostat id="21" temp-set-address="7" fan-address="9" temp-mode-address="10" min-temp="18" max-temp="28" 
+		    temp-change-step="1" board-id="01"/>
+		    
+		    <!--<thermostat id="21" temp-set-address="7" fan-address="9" temp-mode-address="10" min-temp="18" max-temp="28" 
+		    temp-change-step="1" board-id="01" fan-low-com="1" fan-low-fbk="1" fan-mid-com="2" fan-mid-fbk="2" 
+		    fan-high-com="3" fan-high-fbk="3" fan-off-com="6" fan-off-fbk="6" /> 
+		    -->
+		    <!-- Fan Speed and Mode setting values to be hardcoded in code -->
+		    <!-- Temp Mode Address is for changing Centigrade to Fahrenheit -->
+	</thermostat-mappings>
+	
+	<door-mappings lock-interval-sec="8">
+		    <door id="31" address="101" board-id="01"/>	  
+	</door-mappings>
+	
+	<key-card-mapping id="41" address="5" board-id="01">
+		    <key-card operation="ON">
+			   <!--<multi-operation id="CHECKIN"/>-->
+			   <multi-operation id="501"/> 
+		    </key-card>		
+		    <key-card operation="OFF">
+			   <multi-operation id="502"/> 
+		    </key-card> 
+	</key-card-mapping>
+	
+	<service-mappings>
+		<service id="DND" address="6" on-value="7" off-value="0" board-id="01" ignorebell-blinking-counter="10" ignorebell-blinking-in-millisec="600"/>
+      		<service id="MUR" address="6" on-value="1" off-value="0" board-id="01"/>
+		<service id="IGNORE-BELL" board-id="01"/>
+	</service-mappings>
+	
+	<scene-mappings>
+		<scene id="31" address="11" command="1" board-id="01"/><!-- Global Master - ON-->
+		<scene id="32" address="11" command="0" board-id="01"/><!-- Global Master - OFF -->
+		<scene id="33" address="17" command="1" board-id="01"/> <!-- Bathroom Master - ON -->
+		<scene id="34" address="17" command="0" board-id="01"/> <!-- Bathroom Master - OFF -->		
+	</scene-mappings>
+	
+</interel-configuration>

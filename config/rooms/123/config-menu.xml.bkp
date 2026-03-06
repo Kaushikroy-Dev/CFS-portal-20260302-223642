@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+		<smartler-dynamic-menu>
+			<menus>
+                  <menu name="ITC HOTELS" img="" type="0" editable="true">
+                  <menu name="823" img="" type="0" editable="true">
+                  <menu name="Bed Room" img="" type="0" editable="true">
+                <component id="823101" type="LIGHT" camera-ip="none" name="Reading Left" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="823102" type="LIGHT" camera-ip="none" name="Reading Right" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="823103" type="LIGHT" camera-ip="none" name="Decorative Left" visible="true" img="/images/rms/chandelier.png"/>
+                <component id="823104" type="LIGHT" camera-ip="none" name="Decorative Right" visible="true" img="/images/rms/readinglamp.png"/>
+                <component id="823105" type="LIGHT" camera-ip="none" name="Night Lamp" visible="true" img="/images/rms/floorlamp.png"/>
+                <component id="823106" type="LIGHT" camera-ip="none" name="Ceiling Light" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="823107" type="LIGHT" camera-ip="none" name="Vestibule Light" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="823108" type="LIGHT" camera-ip="none" name="Bathtube Light" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="823109" type="LIGHT" camera-ip="none" name="Shower Light" visible="true"/>
+                <component id="823110" type="LIGHT" camera-ip="none" name="Wardrobe Light" visible="true"/>
+                <component id="823201" type="AIR_CONDITION" camera-ip="none" name="Bed Room AC" visible="true"/>
+                <component id="823301" type="SCENE" camera-ip="none" name="Bed Room Good Night" visible="true"/>
+                <component id="823302" type="SCENE" camera-ip="none" name="Bed Room Bright" visible="true"/>
+                <component id="823303" type="SCENE" camera-ip="none" name="Bed Room Cinema" visible="true"/>
+                <component id="823304" type="SCENE" camera-ip="none" name="Dining" visible="true"/>
+                <component id="823305" type="SCENE" camera-ip="none" name="Bed Room Responsible Luxury" visible="true"/>
+        </menu>	
+
+                 <menu name="Living Room" img="" type="0" editable="true">
+               <component id="823111" type="LIGHT" camera-ip="none" name="Study Lamp" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="823112" type="LIGHT" camera-ip="none" name="Ceiling Light" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="823113" type="LIGHT" camera-ip="none" name="Stand Lamp 1" visible="true" img="/images/rms/bed-reading-light.png"/>
+                <component id="823114" type="LIGHT" camera-ip="none" name="Stand Lamp 2" visible="true" img="/images/rms/bed-reading-light.png"/>
+                <component id="823202" type="AIR_CONDITION" camera-ip="none" name="Living Room AC" visible="true"/>
+                <component id="823306" type="SCENE" camera-ip="none" name="Living Room Good Night" visible="true"/>
+                <component id="823307" type="SCENE" camera-ip="none" name="Living Room Bright" visible="true"/>
+                <component id="823308" type="SCENE" camera-ip="none" name="Living Room Cinema" visible="true"/>
+                <component id="823309" type="SCENE" camera-ip="none" name="Living Room Responsible Luxury" visible="true"/>
+
+                                  </menu>
+				</menu>
+			    </menu>
+			    <menu name="Utility" type="2" editable="false">
+                                <component id="DND" type="SERVICE" subType="DND" name="Do Not Disturb" visible="true"/>
+                                <component id="MUR" type="SERVICE" subType="MUR" name="Make Your Room" visible="true"/>
+                                <component id="DOORBELL" type="SERVICE" subType="DOORBELL" visible="false" feedback-disable="true"/>
+                            	<component id="IGNORE-BELL" type="SERVICE" subType="IGNORE-BELL" visible="false"/>
+				<component id="GLOBAL-MASTER-ON" type="SCENE" master-type="master-on" name="MASTER-ON" visible="true" feedback-disable="true"/>
+                                <component id="GLOBAL-MASTER-OFF" type="SCENE" master-type="master-off" name="MASTER-OFF" visible="true" feedback-disable="true"/>
+			    </menu>
+			</menus>
+			<comp-feedback-guide>
+				    <comp type="LIGHT" feedback-available="true" />
+					<comp type="DRAPE" feedback-available="false" />
+          <comp type="CEILING_FAN" feedback-available="true" />
+          <comp type="AIR_CONDITION" feedback-available="true" />
+          <comp type="MULTI-OPT" feedback-available="false" />
+          <comp type="SCENE" feedback-available="false" />
+          <comp type="DOOR" feedback-available="true" />
+          <comp type="IR_BLASTER" feedback-available="false" />
+          <comp type="SECURITY-SERVICE" feedback-available="true" />
+          <comp type="CAMERA" feedback-available="true" />
+          <comp type="SERVICE" item-wise-availability="true">
+               <item id="DND" feedback-available="true"/>
+               <item id="MUR" feedback-available="true"/>
+               <item id="GLOBAL-MASTER-ON" feedback-available="false"/>
+               <item id="GLOBAL-MASTER-OFF" feedback-available="false"/>
+               <item id="LAUNDRY" feedback-available="false"/>
+               <item id="SERVICE" feedback-available="false"/>
+               <item id="IGNORE-BELL" feedback-available="true"/>
+               <item id="DOORBELL" feedback-available="true"/>
+         </comp>
+			</comp-feedback-guide>
+		</smartler-dynamic-menu>

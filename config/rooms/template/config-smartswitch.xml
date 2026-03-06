@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smart-switch-configuration  connection-availability-check-interval-sec="10">			<!-- For Smartswitch connection -->
+	<switch-boards> 		
+	        <board id="82305" port="8899" name="Service" ip="10.172.23.81" switch-count = "5"/>
+		<board id="82301" port="8899" name="Light"   ip="10.172.23.82" switch-count = "10"/>
+                <board id="82302" port="8899" name="Light"   ip="10.172.23.83" switch-count = "10"/>
+                <board id="82303" port="8899" name="Light"   ip="10.172.23.85" switch-count = "10"/>
+                <board id="82304" port="8899" name="Light"   ip="10.172.23.84" switch-count = "10"/>
+	</switch-boards>
+	
+	<lights-mappings>
+
+		<light id="823104" address="01" board-id="82304"/>
+		<light id="823102" address="02" board-id="82304"/>
+	 	<light id="823101" address="03" board-id="82304"/>
+		<light id="823103" address="04" board-id="82304"/>
+                <light id="823118" address="06" board-id="82304"/>
+                <light id="823106" address="07" board-id="82304"/>
+                <light id="823107" address="08" board-id="82304"/>
+                <light id="823108" address="09" board-id="82304"/>
+
+                <light id="823109" address="01" board-id="82302"/>
+                <light id="823110" address="02" board-id="82302"/>
+                <light id="823131" address="03" board-id="82302"/>
+                <light id="823117" address="08" board-id="82302"/> 
+                <light id="823112" address="04" board-id="82302"/>
+                <light id="823113" address="07" board-id="82302"/>
+
+                <light id="823114" address="01" board-id="82303"/>
+                <light id="823115" address="02" board-id="82303"/>
+                <light id="823116" address="06" board-id="82303"/>
+                <light id="823111" address="07" board-id="82303"/>
+                <light id="823105" address="08" board-id="82303"/>
+ 
+                <light id="823119" address="01" board-id="82301"/>
+                <light id="823123" address="03" board-id="82301"/>
+                <light id="823120" address="04" board-id="82301"/>
+                <light id="823121" address="07" board-id="82301"/>
+                <light id="823122" address="08" board-id="82301"/>
+ 	</lights-mappings>
+
+	
+
+	<service-mappings>
+		<service id="DND" address="01" board-id="82305"/> 
+		<service id="MUR" address="02" board-id="82305"/>
+		<service id="KEYCARD" address="05" board-id="82305"/>
+	</service-mappings>
+
+	<scenes>	
+                <scene id="823301">
+                        <operation id="823101" name="OFF"/>
+                        <operation id="823102" name="OFF"/>
+                         <operation id="823103" name="OFF"/>
+                        <operation id="823104" name="OFF"/>
+                        <operation id="823105" name="OFF"/>
+                         <operation id="823106" name="OFF"/>
+                        <operation id="823107" name="OFF"/> 
+                        <operation id="823108" name="OFF"/>
+			<operation id="500" name="OFF"/>
+			<operation id="501" name="OFF"/>
+                </scene>
+                <scene id="823302">
+                        <operation id="823101" name="ON"/>
+                        <operation id="823102" name="ON"/>
+                         <operation id="823103" name="ON"/>
+                        <operation id="823104" name="ON"/>
+                        <operation id="823105" name="ON"/>
+                         <operation id="823106" name="ON"/>
+                        <operation id="823107" name="ON"/>
+                        <operation id="823108" name="ON"/>
+                </scene>
+	    	
+	    	<scene id="823303">
+			<operation id="823101" name="OFF"/>
+	    		<operation id="823102" name="OFF"/>  
+	    	        <operation id="823103" name="OFF"/>
+	    		<operation id="823104" name="OFF"/>
+                        <operation id="823105" name="ON"/>
+                         <operation id="823106" name="ON"/>
+                        <operation id="823107" name="ON"/>
+                        <operation id="823108" name="OFF"/>  
+		</scene>
+		<scene id="823305">
+			 <operation id="823101" name="ON"/>
+                        <operation id="823102" name="ON"/>
+                        <operation id="823103" name="OFF"/>
+                        <operation id="823104" name="OFF"/>
+                        <operation id="823105" name="OFF"/>
+                         <operation id="823106" name="OFF"/>
+                        <operation id="823107" name="ON"/>
+                        <operation id="823108" name="ON"/>
+		</scene>
+                <scene id="823304">
+                       <operation id="823101" name="ON"/>
+                        <operation id="823102" name="ON"/>
+                        <operation id="823103" name="OFF"/>
+                        <operation id="823104" name="OFF"/>
+                        <operation id="823105" name="OFF"/>
+                         <operation id="823106" name="OFF"/>
+                        <operation id="823107" name="ON"/>
+                        <operation id="823121" name="ON"/>
+                        <operation id="823122" name="ON"/>
+                        <operation id="823123" name="ON"/>
+                </scene>
+               
+               <scene id="823306">
+                        <operation id="823109" name="OFF"/>
+                        <operation id="823110" name="OFF"/>
+                        <operation id="823111" name="OFF"/>
+                        <operation id="823112" name="OFF"/>
+                        <operation id="823113" name="OFF"/>
+                </scene>
+
+              <scene id="823307">
+                        <operation id="823109" name="ON"/>
+                        <operation id="823110" name="ON"/>
+                        <operation id="823111" name="ON"/>
+                        <operation id="823112" name="ON"/>
+                        <operation id="823113" name="ON"/>
+                </scene>
+
+
+              <scene id="823308">
+                        <operation id="823109" name="ON"/>
+                        <operation id="823110" name="ON"/>
+                        <operation id="823111" name="OFF"/>
+                        <operation id="823112" name="OFF"/>
+                        <operation id="823113" name="OFF"/>
+                </scene>
+
+              <scene id="823309">
+                        <operation id="823109" name="OFF"/>
+                        <operation id="823110" name="ON"/>
+                        <operation id="823111" name="OFF"/>
+                        <operation id="823112" name="OFF"/>
+                        <operation id="823113" name="ON"/>
+                </scene>
+	</scenes>
+
+	<key-card-mappings>
+		<key-card-mapping id="823301" address="05" board-id="82305">
+                        <key-card operation="ON">
+                                <multi-operation id="823401"/>
+                       		<multi-operation id="CHECKIN"/>
+			 </key-card>
+                        <key-card operation="OFF">
+                                <multi-operation id="823402"/>
+                        </key-card>
+                </key-card-mapping>
+	</key-card-mappings>
+
+</smart-switch-configuration>
+

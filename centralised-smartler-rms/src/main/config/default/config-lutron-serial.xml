@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lutron-serial-configuration>
+	<port-name>/dev/ttyUSB0</port-name>
+	<light-mappings>
+		<!--<light id="1"  integration-id="0x000b386a" component-id="1"/>
+		<light id="2"  integration-id="0x000b386a" component-id="2"/>
+		<light id="3"  integration-id="0x000b386a" component-id="3"/>
+		<light id="4"  integration-id="0x000b386a" component-id="4"/>-->
+		<light id="1"  integration-id="0x000b388c" component-id="1"/>
+		<light id="2"  integration-id="0x000b388c" component-id="2"/>
+		<light id="3"  integration-id="0x000b388c" component-id="3"/>
+		<light id="4"  integration-id="0x000b388c" component-id="4"/>
+	    <light id="5"  integration-id="0x000b388c" component-id="5"/>
+	</light-mappings>
+	<drape-mappings>
+	<!-- action-number="4" for direct address action-number="3" for scene address -->
+	<!-- Using Scene -->
+		<!-- <drape id="11" open-integration-id="0x002e32b0" open-component-id="1" open-action-number="3" close-integration-id="0x002e32b0" close-component-id="2" close-action-number="3" stop-integration-id="0x002e32b0" stop-component-id="5" stop-action-number="3"/>--> <!-- Main Curtain -->
+		<!--<drape id="12" open-integration-id="0x002e32b0" open-component-id="3" open-action-number="3" close-integration-id="0x002e32b0" close-component-id="4" close-action-number="3" stop-integration-id="0x002e32b0" stop-component-id="5" stop-action-number="3"/>--> <!-- Shear Curtain -->
+
+	<!-- Using Direct -->
+		<!--<drape id="11" open-integration-id="0x000b386a" open-component-id="38" open-action-number="4" close-integration-id="0x000b386a" close-component-id="40" close-action-number="4" stop-integration-id="0x000b386a" stop-component-id="42" stop-action-number="4"/> --> <!-- Main Curtain -->
+		<!--<drape id="12" open-integration-id="0x000b386a" open-component-id="44" open-action-number="4" close-integration-id="0x000b386a" close-component-id="46" close-action-number="4" stop-integration-id="0x000b386a" stop-component-id="48" stop-action-number="4"/> --><!-- Shear Curtain -->
+		<drape id="11" open-integration-id="0x002e3ccc" open-component-id="1" open-action-number="3" close-integration-id="0x002e3ccc" close-component-id="2" close-action-number="3" stop-integration-id="0x002e3ccc" stop-component-id="5" stop-action-number="3"/> <!-- Main Curtain -->
+		<drape id="12" open-integration-id="0x002e3ccb" open-component-id="3" open-action-number="3" close-integration-id="0x002e3ccb" close-component-id="4" close-action-number="3" stop-integration-id="0x002e3ccb" stop-component-id="5" stop-action-number="3"/> <!-- Shear Curtain -->
+	</drape-mappings>
+	<scene-mappings>
+		<!-- <scene id="21" integration-id="0x002e3c87" component-id="4" />--> <!-- All ON -->
+		<!--<scene id="22" integration-id="0x002e3c87" component-id="5" />--> <!-- All OFF -->
+		<!--<scene id="23" integration-id="0x002e3c87" component-id="4" />--> <!-- Welcome ON -->
+		<!--<scene id="24" integration-id="0x002e3c87" component-id="3" />-->  <!-- Welcome OFF -->
+		<!--<scene id="25" integration-id="0x002e3c87" component-id="2" />-->  <!-- Bathroom -->
+		<!--<scene id="26" integration-id="0x002e3c87" component-id="3" />-->  <!-- Wash Basin -->
+		<!--<scene id="27" integration-id="0x002e32ae" component-id="3" />-->  <!-- Night -->
+		<scene id="21" integration-id="0x002e399e" component-id="1" /> <!-- All ON -->
+		<scene id="22" integration-id="0x002e399e" component-id="2" /> <!-- All OFF -->
+		<scene id="23" integration-id="0x002e3c62" component-id="1" /> <!-- Welcome ON -->
+		<scene id="28" integration-id="0x002e3c62" component-id="2" />  <!-- Tub Basin -->
+	    <scene id="29" integration-id="0x002e3c62" component-id="3" />  <!-- Shower WC -->
+		<scene id="30" integration-id="0x002e399e" component-id="3" />  <!-- Night -->
+	</scene-mappings>
+	<service-mappings>
+		<!-- <service id="DND" integration-id="0x002e32ae" component-id="5" feedbck-integration-id="0x00222df7" feedbck-component-id="2" />
+		<service id="SERVICE" integration-id="0x002e32ae" component-id="4" feedbck-integration-id="0x00222df7" feedbck-component-id="1" />-->
+		<service id="DND" integration-id="0x002e39f3" component-id="5" feedbck-integration-id="0x00222d4b" feedbck-component-id="2" />
+		<service id="SERVICE" integration-id="0x002e39f3" component-id="4" feedbck-integration-id="0x00222d4b" feedbck-component-id="1" />
+	</service-mappings>
+</lutron-serial-configuration>																																																																																																

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coolmaster-configuration>
+	<coolmaster-ip>192.168.10.201</coolmaster-ip> <!-- 192.168.10.201 -->
+	<port>10102</port>
+	<coolmaster-data-retrieving-frequency>3000</coolmaster-data-retrieving-frequency>
+
+	<air-condition-mappings>
+	    <air-condition id="08" indoor-unit-id="L1.100" />       <!-- foyer -->
+	    <air-condition id="03" indoor-unit-id="L1.101" />       <!-- bedroom 01-->
+	    <air-condition id="04" indoor-unit-id="L1.102" />       <!-- bedroom 02-->
+	    <air-condition id="11" indoor-unit-id="L1.103" />       <!-- kitchen -->
+	    <air-condition id="07" indoor-unit-id="L1.104" />       <!-- dinning 2unit L1.104 L1.105 -->
+	    <air-condition id="09" indoor-unit-id="L1.106" />       <!-- family -->
+	    <air-condition id="10" indoor-unit-id="L1.107" />       <!-- living room 3 units L1.107 L1.108 L1.109 -->
+	    <air-condition id="06" indoor-unit-id="L1.110" />       <!-- bedroom 04-->
+	    <air-condition id="05" indoor-unit-id="L1.111" />       <!-- bedroom 05-->
+	    <air-condition id="01" indoor-unit-id="L1.112" />       <!-- master bedroom-->
+	    <air-condition id="02" indoor-unit-id="L1.113" />       <!-- master bedroom lounge-->
+	    <air-condition id="12" indoor-unit-id="L1.114" />       <!-- master bedroom dressing-->
+	   
+	</air-condition-mappings>
+	
+</coolmaster-configuration>

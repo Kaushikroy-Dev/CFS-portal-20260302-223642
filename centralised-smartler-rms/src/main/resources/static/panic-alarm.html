@@ -1,0 +1,146 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Panic Alarm Panel</title>
+<link rel="stylesheet" href="css/panicalarm-style.css" />
+<script type="text/javascript" src="js/jquery_latest.js"></script>
+<script type="text/javascript">	     
+
+$(document).ready(function(){
+	var hostName= location.host;
+	
+	var ws = new WebSocket("ws://" + hostName + "/smartler/UUID0000001/connect");
+	
+	var jsonObj = new Object();
+    jsonObj.comp= "PANIC-ALARM";            
+    jsonObj.opt = "STATUS";  
+	 
+	var menuObjURL = "http://" + hostName + "/smartler/rest/dynamic-menu.json"; 
+
+	$.ajax({
+             url     : menuObjURL,
+             cache   : false, 
+             success : function (data) 
+             {
+            	 populatePanicAlarmDisplay(data);
+             },
+             error : function (e) 
+             {           
+                 alert("Error : " + e);
+               
+             }
+          });
+
+
+	var populatePanicAlarmDisplay = function(data)
+	{
+		
+		for(var i in data.menus.menu)
+		{
+			var menuObj = data.menus.menu[i];
+			if(menuObj.type == "0")
+			{
+				if(menuObj.hasOwnProperty('component'))
+				{
+					for(var j in menuObj.component)
+					{
+						var areaName =  menuObj.name;
+						var compObj = menuObj.component[j];
+						if(compObj.type == "PANIC-ALARM")
+						{
+							drawAlaramIndicator(compObj,areaName);
+						}
+					}
+							
+				}
+				if(menuObj.hasOwnProperty('menu'))
+				{
+					for(var i in menuObj.menu)
+					{
+						var roomName =  menuObj.menu[i].name;
+						if(menuObj.menu[i].type == "0")
+						{
+							for(var j in menuObj.menu[i].component)
+							{
+								var compObj = menuObj.menu[i].component[j];
+								if(compObj.type == "PANIC-ALARM")
+								{
+									drawAlaramIndicator(compObj,roomName);
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		callForInitialFeedBack();
+	};
+	
+	var drawAlaramIndicator = function(compObj,roomName)
+	{
+		var compObjId = compObj.id;	
+		
+		var alarmDispName;
+		if(roomName == undefined)
+		{
+			alarmDispName = compObj.name;
+		}
+		else
+		{
+			alarmDispName = roomName + " - " + compObj.name
+		}
+		
+		var alarmComp = '<div class="box">';
+		alarmComp += '<div class="boxcontent gray" title="' + alarmDispName +  '">';
+		alarmComp += '<div class="btnstatus"><img id="' + compObjId + '" src="images/switch-gray.png" /></div>';
+		alarmComp += '<div class="btninfo">';
+		alarmComp += '<label>' + alarmDispName + '</label>';
+		alarmComp += '</div></div></div>';
+		$("#container").append(alarmComp);
+	}
+    var callForInitialFeedBack = function()
+    {
+    	setTimeout(function(){
+			ws.send(JSON.stringify(jsonObj));
+		},250);
+    };
+	
+
+	ws.onmessage = function(e) 
+       {        
+			var obj = e.data;
+			if(obj.indexOf("Welcome") == -1)
+			{
+			 	obj = JSON.parse(e.data);
+				for(i=0;i<obj.length;i++)
+				{
+					if(obj[i].comp == "PANIC-ALARM")
+					{
+						if(document.getElementById(obj[i].id))
+						{
+							if(obj[i].status == "ON")
+							{
+								document.getElementById(obj[i].id).src="images/switch-red.gif";
+								var parentObj = document.getElementById(obj[i].id).parentElement.parentElement;
+								parentObj.className = "boxcontent red";
+							}
+							else
+							{
+								document.getElementById(obj[i].id).src="images/switch-green.png";
+								var parentObj = document.getElementById(obj[i].id).parentElement.parentElement;
+								parentObj.className = "boxcontent green";
+							}
+						}
+					}
+				}
+			}
+       }
+});
+</script>
+</head>
+
+<body>
+	<div class="container" id="container"/>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<multi-operation-mappings>
+
+	<multi-operation id="GLOBAL-MASTER-ON">
+        	<operation id="823101" component="LIGHT" name="ON" initial-delay-ms="0"/>
+     		<operation id="823102" component="LIGHT" name="ON" initial-delay-ms="500"/>
+    		<operation id="823103" component="LIGHT" name="ON" initial-delay-ms="500"/> 
+     		<operation id="823104" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823105" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823106" component="LIGHT" name="ON" initial-delay-ms="500"/> 
+                <operation id="823107" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823108" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823109" component="LIGHT" name="ON" initial-delay-ms="500"/> 
+                <operation id="823110" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823111" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823112" component="LIGHT" name="ON" initial-delay-ms="500"/> 
+                <operation id="823113" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823114" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823115" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823116" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823117" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823118" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823119" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823120" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823121" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823122" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823123" component="LIGHT" name="ON" initial-delay-ms="500"/>
+	</multi-operation>
+        <multi-operation id="GLOBAL-MASTER-OFF">
+                <operation id="823101" component="LIGHT" name="OFF" initial-delay-ms="0"/>
+                <operation id="823102" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823103" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823104" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823105" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823106" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823107" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823108" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823109" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823110" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823111" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823112" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823113" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823114" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823115" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823116" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823117" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823118" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823119" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823120" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823121" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823122" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823123" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+      	</multi-operation>
+      
+
+	<multi-operation id="823401" async="true"> <!--<Keycard ON> -->
+                <operation id="823101" component="LIGHT" name="ON" initial-delay-ms="0"/>
+                <operation id="823102" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823103" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823104" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823105" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823106" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823107" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823108" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823109" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823110" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823111" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823112" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823113" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823114" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823115" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823116" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823117" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823118" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823119" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823120" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823121" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823122" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823123" component="LIGHT" name="ON" initial-delay-ms="500"/>
+		
+		            <operation id="82300" component="IR_BLASTER" name="ON" initial-delay-ms="500"/>
+		            <operation id="82301" component="IR_BLASTER" name="ON" initial-delay-ms="500"/> 
+		
+        </multi-operation>
+
+        <multi-operation id="823402">  <!--<Keycard OFF> -->
+                <operation id="823101" component="LIGHT" name="OFF" initial-delay-ms="0"/>
+                <operation id="823102" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823103" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823104" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823105" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823106" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823107" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823108" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823109" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823110" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823111" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823112" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823113" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823114" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823115" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823116" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823117" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823118" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823119" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823120" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823121" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823122" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+                <operation id="823123" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+        </multi-operation>
+
+	<multi-operation id="CHECKIN">  <!--<FIRST KEYCARD ON> -->
+                <operation id="823101" component="LIGHT" name="ON" initial-delay-ms="0"/>
+                <operation id="823102" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823103" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823104" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823105" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823106" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823107" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823108" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823109" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823110" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823111" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823112" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823113" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823114" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823115" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823116" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823117" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823118" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823119" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823120" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823121" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823122" component="LIGHT" name="ON" initial-delay-ms="500"/>
+                <operation id="823123" component="LIGHT" name="ON" initial-delay-ms="500"/>
+        </multi-operation>
+
+
+</multi-operation-mappings>

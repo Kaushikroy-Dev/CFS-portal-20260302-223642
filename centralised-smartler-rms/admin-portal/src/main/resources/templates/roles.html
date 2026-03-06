@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head th:replace="~{fragments/header :: head}"></head>
+
+<body>
+    <div class="app-shell">
+        <div th:replace="~{fragments/sidebar :: sidebar}"></div>
+        <div class="page-body">
+            <header th:replace="~{fragments/header :: header}"></header>
+            <main class="container">
+                <div th:if="${message}" class="message success" th:text="${message}"></div>
+                <div th:if="${error}" class="message error" th:text="${error}"></div>
+
+                <div class="flex-between">
+                    <div>
+                        <h1>Roles</h1>
+                        <p class="subtitle" style="margin-bottom: 0;">Create roles and assign permissions</p>
+                    </div>
+                    <a th:href="@{/admin/roles/new}" class="btn btn-primary btn-sm">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                        Add Role
+                    </a>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Description</th>
+                                <th>Internal</th>
+                                <th># Permissions</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr th:each="r : ${roles}">
+                                <td><code style="color: var(--accent-color);" th:text="${r.name}">ROLE</code></td>
+                                <td th:text="${r.description}">description</td>
+                                <td>
+                                    <span class="badge" th:classappend="${r.internal} ? 'badge-admin' : 'badge-config'"
+                                        th:text="${r.internal} ? 'Yes' : 'No'">No</span>
+                                </td>
+                                <td>
+                                    <span class="badge badge-config"
+                                        th:text="${r.permissions != null ? r.permissions.size() : 0}">0</span>
+                                </td>
+                                <td class="actions-cell">
+                                    <a th:href="@{/admin/roles/{id}/edit(id=${r.id})}"
+                                        class="btn btn-secondary btn-sm">Edit</a>
+                                    <form th:action="@{/admin/roles/{id}/delete(id=${r.id})}" method="post"
+                                        style="display:inline;" onsubmit="return confirm('Delete this role?');">
+                                        <input type="hidden" th:name="${_csrf.parameterName}"
+                                            th:value="${_csrf.token}" />
+                                        <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                                    </form>
+                                </td>
+                            </tr>
+                            <tr th:if="${#lists.isEmpty(roles)}">
+                                <td colspan="5" class="text-center" style="padding: 3rem; color: var(--text-muted);">No
+                                    roles found.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <footer th:replace="~{fragments/footer}"></footer>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

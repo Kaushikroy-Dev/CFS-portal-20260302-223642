@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smartler-configuration smartler-ip="192.168.82.2">
+    <controllers>
+        <cbus-controller enable="true">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <door enable="false"/>
+            <ceiling-fan enable="false"/>
+        </cbus-controller>
+        
+        <knx-tcp-controller enable="false">
+            <light enable="true"/>
+            <drape enable="false"/>
+            <door enable="false"/>
+            <thermostat enable="false"/>
+	    	<key-card enable="false"/>
+	   		<service enable="false"></service>
+        </knx-tcp-controller>
+        
+        <coolmaster-controller enable="false">
+            <air-condition enable="false"/>
+        </coolmaster-controller>
+        
+        <ir-blaster-controller enable="true"/>
+        
+        <smart-switch-controller enable="true">
+            <light enable="true" reporting-enabled="false"/>
+            <scene enable="true"/>
+            <door enable="true"/>
+            <drape enable="false"/>
+	    <service enable="true"/>
+	    <key-card enable="true"/>
+	    <ringer enable="false"/>
+        </smart-switch-controller>
+        
+        <keytronics-controller enable="false">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <ceiling-fan enable="false"/>
+        </keytronics-controller>
+        
+        <honeywell-inncom-controller enable="false">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <service enable="false"/>
+            <thermostat enable="false"/>
+            <key-card enable="false"/>
+        </honeywell-inncom-controller>
+        
+        <leo-controller enable="false">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <air-condition enable="false"/>
+            <scene enable="false"/>
+            <dnd enable="false"/>
+            <mur enable="false"/>
+            <laundry enable="false"/>
+        </leo-controller>
+        
+        <kolors-controller enable="false">
+            <light enable="false"/>
+            <ceiling-fan enable="false"/>
+            <drape enable="false"/>
+        </kolors-controller>
+        
+        <ringer-controller enable="false"/>
+        
+        <msr-thermostat-controller enable="false">
+            <air-condition enable="false" reporting-enabled="false"/>
+        </msr-thermostat-controller>
+        
+        <msr-vallay-service-controller enable="false">
+            <service  enable="false"/>
+        </msr-vallay-service-controller>
+	
+		<secondary-tcp-device-controller enable="false" />
+	
+		<smart-switch-serial-controller enable="false">
+	          <light enable="false"/>
+	          <door enable="false"/>
+	          <key-card enable="false"/>
+	     </smart-switch-serial-controller>
+	     
+	     <pamba-controller enable="false">
+            <light enable="false"/>
+            <air-condition enable="false"/>
+            <scene enable="false"/>
+            <service enable="false"/>
+            <door enable="false"/>
+            <key-card enable="false"/>
+         </pamba-controller>
+         
+        <hrc-controller enable="false">
+            <light enable="false"/>
+            <air-condition enable="false"/>
+	   		<service enable="false"/>
+	   		<scene enable="false"/>
+	   		<key-card enable="false"/>
+        </hrc-controller>
+        
+        <lutron-tcpip-controller enable="false">
+	   		<scene enable="false"/>
+	   		<service enable="false"/>
+	   		<thermostat enable="false"/>
+            <drape enable="false"/>
+            <light enable="false"/><!-- Written but not tested -->
+            <ceiling-fan enable="false"/>
+        </lutron-tcpip-controller>
+        
+        <daikin-ac-controller enable="false">
+            <air-condition enable="false"/>
+        </daikin-ac-controller>
+         
+        <msr-panic-tcpip-controller enable="false">
+	    	<panic-alarm enable="false"/>
+        </msr-panic-tcpip-controller>
+        
+        <pamba-tcp-rms-controller enable="false">
+            <light enable="false"/>
+            <air-condition enable="false"/>
+            <scene enable="false"/>
+            <service enable="false"/>
+            <door enable="false"/>
+            <key-card enable="false"/>
+         </pamba-tcp-rms-controller>
+         
+         <msr-thermostat-tcpip-controller enable="false">
+            <air-condition enable="true"/>
+        </msr-thermostat-tcpip-controller>
+        
+    </controllers>
+</smartler-configuration>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<secondary-tcp-device-configuration>
+	<switch-boards-config>
+		<board id="01" port="5000" /> <!-- 8080 -->
+	</switch-boards-config>
+	<service-mappings>
+		<service id="CAMERABELL1" board-id="01"  client-ip="172.16.14.5" feedback-address="01" feedbak-only="true" physical-bell-id="101"/>
+		<service id="CAMERABELL2" board-id="01"  client-ip="172.16.14.33" feedback-address="02" feedbak-only="true" physical-bell-id="102"/>
+	</service-mappings>
+</secondary-tcp-device-configuration>

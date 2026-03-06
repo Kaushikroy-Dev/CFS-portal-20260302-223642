@@ -1,0 +1,13 @@
+[Unit]
+Description=FileBeat Service
+After=network.target
+
+
+[Service]
+Type=simple
+ExecStart=/usr/java/filebeat/startup.sh
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+

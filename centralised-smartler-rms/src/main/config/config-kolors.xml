@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<kolors-configuration port="8899">
+    <switch-boards>
+        <board id="01" ip="192.168.0.201" command-address="73"/>
+    </switch-boards>
+     <lights-mappings>
+        <light id="1" address="97" board-id="01"/>
+        <light id="2" address="98" board-id="01"/>
+        <light id="3" address="99" board-id="01"/>
+        <light id="4" address="100" board-id="01"/>
+    </lights-mappings>
+	<ceiling-fan-mappings>
+		<ceiling-fan  id="5" address="107" speed-address="110"  board-id="01"/>          		  
+	</ceiling-fan-mappings>
+	<drapes-mappings>
+		<drape id="6" open-address="97" close-address="98" board-id="02"/>         		  
+	</drapes-mappings>
+</kolors-configuration>

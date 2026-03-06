@@ -1,0 +1,37 @@
+<multi-operation-mappings>
+
+	<multi-operation id="GLOBAL-MASTER-ON">
+		<operation id="10201" component="LIGHT" name="ON" initial-delay-ms="0" />
+		<operation id="10202" component="LIGHT" name="ON" initial-delay-ms="500" />
+		<operation id="10203" component="LIGHT" name="ON" initial-delay-ms="500" />
+		<operation id="10204" component="LIGHT" name="ON" initial-delay-ms="500" />
+	</multi-operation>
+	<multi-operation id="GLOBAL-MASTER-OFF">
+		<operation id="10201" component="LIGHT" name="OFF" initial-delay-ms="0" />
+		<operation id="10202" component="LIGHT" name="OFF"
+			initial-delay-ms="500" />
+		<operation id="10203" component="LIGHT" name="OFF"
+			initial-delay-ms="500" />
+		<operation id="10204" component="LIGHT" name="OFF"
+			initial-delay-ms="500" />
+	</multi-operation>
+
+
+	<multi-operation id="102101" async="true"> <!--<Keycard ON> -->
+		<operation id="10201" component="LIGHT" name="ON" initial-delay-ms="0" />
+		<operation id="10202" component="LIGHT" name="ON" initial-delay-ms="500" />
+		<operation id="10203" component="LIGHT" name="OFF"
+			initial-delay-ms="500" />
+		<operation id="10204" component="LIGHT" name="OFF"
+			initial-delay-ms="500" />
+	</multi-operation>
+
+	<multi-operation id="102102">  <!--<Keycard OFF> -->
+		<operation id="10201" component="LIGHT" name="OFF" initial-delay-ms="0"
+			async="true" />
+		<operation id="10202" component="LIGHT" name="OFF"
+			initial-delay-ms="500" />
+		<operation id="10203" component="LIGHT" name="ON" initial-delay-ms="500" />
+		<operation id="10204" component="LIGHT" name="ON" initial-delay-ms="500" />
+	</multi-operation>
+</multi-operation-mappings>

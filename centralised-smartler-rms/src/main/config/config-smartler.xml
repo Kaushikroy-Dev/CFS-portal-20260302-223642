@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smartler-configuration smartler-ip="localhost">
+    <controllers>
+        <cbus-controller enable="false">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <door enable="false"/>
+            <ceiling-fan enable="false"/>
+        </cbus-controller>
+        
+        <knx-tcp-controller enable="false">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <door enable="false"/>
+            <thermostat enable="false"/>
+	    	<key-card enable="false"/>
+	   		<service enable="false"></service>
+        </knx-tcp-controller>
+        
+        <coolmaster-controller enable="false">
+            <air-condition enable="false"/>
+        </coolmaster-controller>
+        
+        <ir-blaster-controller enable="false"/>
+        
+        <smart-switch-controller enable="false">
+            <light enable="false" reporting-enabled="false"/>
+            <scene enable="false"/>
+            <door enable="false"/>
+            <drape enable="false"/>
+	    <service enable="false"/>
+	    <key-card enable="false"/>
+        </smart-switch-controller>
+        
+        <keytronics-controller enable="false">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <ceiling-fan enable="false"/>
+        </keytronics-controller>
+        
+        <honeywell-inncom-controller enable="false">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <service enable="false"/>
+            <thermostat enable="false"/>
+            <key-card enable="false"/>
+        </honeywell-inncom-controller>
+        
+        <leo-controller enable="false">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <air-condition enable="false"/>
+            <scene enable="false"/>
+            <dnd enable="false"/>
+            <mur enable="false"/>
+            <laundry enable="false"/>
+        </leo-controller>
+        
+        <kolors-controller enable="false">
+            <light enable="false"/>
+            <ceiling-fan enable="false"/>
+            <drape enable="false"/>
+        </kolors-controller>
+        
+        <ringer-controller enable="false"/>
+        
+        <msr-thermostat-controller enable="false">
+            <air-condition enable="false" reporting-enabled="false"/>
+        </msr-thermostat-controller>
+        
+        <msr-vallay-service-controller enable="false">
+            <service  enable="false"/>
+        </msr-vallay-service-controller>
+	
+		<secondary-tcp-device-controller enable="false" />
+	
+		<smart-switch-serial-controller enable="false">
+	          <light enable="false"/>
+	          <door enable="false"/>
+	          <key-card enable="false"/>
+	     </smart-switch-serial-controller>
+	     
+	     <pamba-controller enable="false">
+            <light enable="false"/>
+            <air-condition enable="false"/>
+            <scene enable="false"/>
+            <service enable="false"/>
+            <door enable="false"/>
+            <key-card enable="false"/>
+         </pamba-controller>
+         
+        <hrc-controller enable="false">
+            <light enable="false"/>
+            <air-condition enable="false"/>
+	   		<service enable="false"/>
+	   		<scene enable="false"/>
+	   		<key-card enable="false"/>
+        </hrc-controller>
+        
+        <lutron-tcpip-controller enable="false">
+	   		<scene enable="false"/>
+	   		<service enable="false"/>
+	   		<thermostat enable="false"/>
+            <drape enable="false"/>
+            <light enable="false"/><!-- Written but not tested -->
+            <ceiling-fan enable="false"/>
+        </lutron-tcpip-controller>
+        
+        <daikin-ac-controller enable="false">
+            <air-condition enable="false"/>
+        </daikin-ac-controller>
+         
+        <msr-panic-tcpip-controller enable="false">
+	    	<panic-alarm enable="false"/>
+        </msr-panic-tcpip-controller>
+        
+        <pamba-tcp-rms-controller enable="false">
+            <light enable="false"/>
+            <air-condition enable="false"/>
+            <scene enable="false"/>
+            <service enable="false"/>
+            <door enable="false"/>
+            <key-card enable="false"/>
+         </pamba-tcp-rms-controller>
+         
+        <msr-thermostat-tcpip-controller enable="false">
+            <air-condition enable="false"/>
+        </msr-thermostat-tcpip-controller>
+        
+        <msr-security-service-controller enable="false">
+        	<service enable="false"/>
+        </msr-security-service-controller>
+        
+        <interel-controller enable="false">
+            <light enable="false"/>
+            <drape enable="false"/>
+            <door enable="false"/>
+            <air-condition enable="false"/>
+	    	<key-card enable="false"/>
+	    	<service enable="false"></service>
+	    	<scene enable="false"></scene>
+        </interel-controller>
+        
+        <msr-security-service-tcpip-controller enable="true">
+        	<service enable="true"/>
+        </msr-security-service-tcpip-controller>
+        
+    </controllers>
+	<multi-operation-mappings>
+	
+<!-- 			<multi-operation id="01" check-in="true" start-time="06:00" end-time="18:00"> -->
+<!-- 	            <operation id="02" component="LIGHT" name="OFF" initial-delay-ms="25"/> -->
+<!-- 				<operation id="03" component="IR_BLASTER" name="TV_POWER_ON" initial-delay-ms="0"/> -->
+<!-- 	        </multi-operation> -->
+			
+<!-- 			<multi-operation id="04" start-time="18:01" end-time="05:59"> -->
+<!-- 	          <operation id="05" component="LIGHT" name="OFF" initial-delay-ms="25"/> -->
+<!-- 	        </multi-operation> -->
+		
+<!-- 			<multi-operation id="GLOBAL-MASTER-ON"> -->
+<!-- 	            <operation id="08" component="LIGHT" name="ON" initial-delay-ms="0"/> -->
+<!-- 	            <operation id="09" component="LIGHT" name="ON" initial-delay-ms="0"/> -->
+<!-- 			</multi-operation> -->
+		
+<!-- 	        <multi-operation id="GLOBAL-MASTER-OFF"> -->
+<!-- 	            <operation id="08" component="LIGHT" name="OFF" initial-delay-ms="0"/> -->
+<!-- 	            <operation id="09" component="LIGHT" name="OFF" initial-delay-ms="0"/> -->
+<!-- 	        </multi-operation> -->
+	  
+<!-- 	        <multi-operation id="01" > <Keycard ON> -->
+	       
+<!-- 	            <operation id="08" component="LIGHT" name="OFF" initial-delay-ms="0"/> -->
+<!-- 	            <operation id="09" component="LIGHT" name="OFF" initial-delay-ms="0"/> -->
+<!-- 	            <operation id="20" component="AIR_CONDITION" name="STATE" initial-delay-ms="0"/> -->
+<!-- 	        </multi-operation>	 -->
+	      
+<!-- 	        <multi-operation id="02">  <Keycard OFF> -->
+<!-- 	            <operation id="08" component="LIGHT" name="OFF" initial-delay-ms="0"/> -->
+<!-- 	            <operation id="09" component="LIGHT" name="OFF" initial-delay-ms="0"/> -->
+<!-- 	            <operation id="20" component="AIR_CONDITION" name="PRESERVE" initial-delay-ms="0"/> -->
+
+			<!-- <Aync at Multiopt level -->
+			<multi-operation id="501" async="true"> <!--<Keycard ON> -->
+	       
+ 	            <operation id="1" component="LIGHT" name="OFF" initial-delay-ms="0"/>
+ 	            <operation id="2" component="LIGHT" name="OFF" initial-delay-ms="500"/>
+ 	            <!--<operation id="20" component="AIR_CONDITION" name="STATE" initial-delay-ms="0"/>-->
+ 	        </multi-operation>
+	      
+ 	        <multi-operation id="502">  <!--<Keycard OFF> -->
+ 	        	<!-- <Aync at individual operation level. Don't use in a Multiopt which is already asyn=true -->
+	            <operation id="1" component="LIGHT" name="ON" initial-delay-ms="0" async="true"/> -->
+ 	            <operation id="2" component="LIGHT" name="ON" initial-delay-ms="500"/> -->
+<!-- 	            <operation id="20" component="AIR_CONDITION" name="PRESERVE" initial-delay-ms="0"/> -->
+ 	        </multi-operation>
+<!-- 	        </multi-operation>	 -->
+<!-- 				<multi-operation id="CHECKIN"> -->
+<!-- 				   <operation id="01" component="AIR_CONDITION" name="SET_TEMP" value="22" initial-delay-ms="100"/> -->
+<!-- 		            	   <operation id="01" component="AIR_CONDITION" name="FAN_SPEED" value="LOW" initial-delay-ms="0"/> -->
+<!-- 				</multi-operation> -->
+		</multi-operation-mappings>
+</smartler-configuration>

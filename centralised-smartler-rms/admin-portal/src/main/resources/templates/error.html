@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Error - Admin Portal</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+</head>
+
+<body>
+    <main class="container">
+        <div class="glass-card text-center"
+            style="max-width: 500px; margin: 4rem auto; border-top: 4px solid var(--danger-color);">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="var(--danger-color)" stroke-width="2"
+                style="margin-bottom: 1.5rem;">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <h1 style="color: var(--danger-color)">Error</h1>
+            <p class="subtitle" style="font-size: 1.1rem" th:text="${message}">An unexpected error occurred. Please try
+                again.</p>
+            <p class="text-secondary mb-4" th:text="'Status: ' + ${status}">Status: 500</p>
+
+            <div class="gap-4" style="justify-content: center; margin-top: 2rem;">
+                <a th:href="@{/dashboard}" class="btn btn-primary btn-sm">Back to Dashboard</a>
+                <a th:href="@{/login}" class="btn btn-secondary btn-sm">Go to Login</a>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

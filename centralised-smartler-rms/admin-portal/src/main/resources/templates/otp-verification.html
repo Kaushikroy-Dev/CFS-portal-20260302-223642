@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OTP Verification - Admin Portal</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+</head>
+
+<body>
+    <main class="container">
+        <div class="auth-container">
+            <div class="glass-card auth-card text-center">
+                <h1>OTP Verification</h1>
+                <p class="subtitle">Enter the 6-digit code sent to your email.</p>
+
+                <div th:if="${message}" class="message success" th:text="${message}"></div>
+                <div th:if="${error}" class="message error" th:text="${error}"></div>
+
+                <form th:action="@{/otp/verify}" th:object="${otpVerifyRequest}" method="post">
+                    <div class="form-group">
+                        <label for="otp">OTP Code</label>
+                        <input type="text" id="otp" th:field="*{otpCode}" required maxlength="6" pattern="\d{6}"
+                            placeholder="123456"
+                            style="text-align: center; font-size: 1.5rem; letter-spacing: 0.5em; font-family: monospace;" />
+                    </div>
+                    <button type="submit" class="btn btn-primary mt-4">Verify</button>
+                </form>
+
+                <div class="mt-4">
+                    <form th:action="@{/otp/resend}" method="post">
+                        <button type="submit" class="btn btn-secondary btn-sm">Resend OTP</button>
+                    </form>
+                </div>
+                <a th:href="@{/login}" class="link" style="display: block; margin-top: 2rem;">Return to login</a>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" xmlns:sec="http://www.thymeleaf.org/extras/spring-security">
+
+<head th:replace="~{fragments/header :: head}"></head>
+
+<body>
+    <div class="app-shell">
+        <div th:replace="~{fragments/sidebar :: sidebar}"></div>
+        <div class="page-body">
+            <header th:replace="~{fragments/header :: header}"></header>
+            <main class="container">
+                <div th:if="${message}" class="message success" th:text="${message}"></div>
+                <div th:if="${error}" class="message error" th:text="${error}"></div>
+
+                <div class="flex-between">
+                    <div>
+                        <h1>Configuration</h1>
+                        <p class="subtitle" style="margin-bottom: 0;">Manage application parameters and settings</p>
+                    </div>
+                    <a th:href="@{/config/new}" class="btn btn-primary btn-sm" sec:authorize="hasRole('ADMIN')">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                        </svg>
+                        New Configuration
+                    </a>
+                </div>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Key</th>
+                                <th>Value</th>
+                                <th>Description</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr th:each="c : ${configurations}">
+                                <td><code style="color: var(--primary-color);" th:text="${c.key}">key</code></td>
+                                <td th:text="${c.value}">value</td>
+                                <td th:text="${c.description}">description</td>
+                                <td class="actions-cell">
+                                    <a th:href="@{/config/{id}/edit(id=${c.id})}" class="btn btn-secondary btn-sm"
+                                        sec:authorize="hasAuthority('CONFIG_WRITE')">Edit</a>
+                                    <form th:action="@{/config/{id}/delete(id=${c.id})}" method="post"
+                                        style="display:inline;" onsubmit="return confirm('Delete this configuration?');"
+                                        sec:authorize="hasRole('ADMIN')">
+                                        <input type="hidden" th:name="${_csrf.parameterName}"
+                                            th:value="${_csrf.token}" />
+                                        <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                                    </form>
+                                </td>
+                            </tr>
+                            <tr th:if="${#lists.isEmpty(configurations)}">
+                                <td colspan="4" class="text-center" style="padding: 3rem; color: var(--text-muted);">No
+                                    configurations found.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <footer th:replace="~{fragments/footer}"></footer>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

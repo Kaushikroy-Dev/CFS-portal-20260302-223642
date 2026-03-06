@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<msr-vallay-service-configuration>
+	
+	<port-name>/dev/ttyUSB1</port-name>
+
+	<service-mappings>                         
+		<service id="LAUNDRY" address="01"/>     
+		<service id="SERVICE" address="02"/>              
+    </service-mappings>
+		
+</msr-vallay-service-configuration>

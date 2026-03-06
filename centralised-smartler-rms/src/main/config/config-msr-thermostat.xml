@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<msr-thermostat-configuration>
+	<switch-boards> 		
+		<board id="01">
+			<port-name>/dev/ttyUSB0</port-name>
+		</board>
+        
+        <board id="02">
+			<port-name>/dev/ttyUSB1</port-name>
+		</board>
+	</switch-boards>	
+    <msr-thermostat-mappings>
+		<msr-thermostat id="1" msr-thermostat-address="01" board-id="01" min-temp="18" max-temp="28"/>
+		<msr-thermostat id="2" msr-thermostat-address="01" board-id="02" min-temp="18" max-temp="28"/>
+		<msr-thermostat id="3" msr-thermostat-address="02" board-id="02" min-temp="18" max-temp="28"/>
+		<msr-thermostat id="4" msr-thermostat-address="03" board-id="02"/>
+		<msr-thermostat id="5" msr-thermostat-address="04" board-id="02"/>
+	</msr-thermostat-mappings>
+</msr-thermostat-configuration>

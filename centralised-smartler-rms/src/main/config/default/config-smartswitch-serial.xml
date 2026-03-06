@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smart-switch-serial-configuration>
+	<port-name>/dev/ttyUSB0</port-name>
+		
+	<smart-switch-light-mappings>
+		<smart-switch-light id="01" address="03" board-id="02"/>
+	</smart-switch-light-mappings>
+
+	<smart-switch-door-mappings lock-interval-sec="5">
+		<smart-switch-door id="02" address="01" board-id="01"/>
+	</smart-switch-door-mappings>
+	
+	<key-card-mapping id="20" address="01">
+		<key-card operation="ON">
+			<multi-operation id="8"/>
+		</key-card>
+	
+		<key-card operation="OFF">
+			<multi-operation id="9"/>
+		</key-card>
+	</key-card-mapping>
+
+</smart-switch-serial-configuration>

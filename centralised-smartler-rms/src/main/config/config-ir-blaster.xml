@@ -1,0 +1,134 @@
+<ir-blaster-configuration>
+
+        <command-mappings>
+                <!-- Start Of AC Keys-->
+                <command key="AC_ON"           value="ac.key.on" />
+        <command key="AC_OFF"          value="ac.key.off" />
+                <command key="AC_POWER_TOGGLE" value="ac.key.power.toggle" />
+        <command key="AC_TEMP_INC"     value="ac.key.temp.inc" />
+        <command key="AC_TEMP_DEC"     value="ac.key.temp.dec" />
+
+        <command key="AC_TEMP_16"      value="ac.key.temp.16" />
+        <command key="AC_TEMP_17"      value="ac.key.temp.17" />
+        <command key="AC_TEMP_18"      value="ac.key.temp.18" />
+        <command key="AC_TEMP_19"      value="ac.key.temp.19" />
+        <command key="AC_TEMP_20"      value="ac.key.temp.20" />
+        <command key="AC_TEMP_21"      value="ac.key.temp.21" />
+        <command key="AC_TEMP_22"      value="ac.key.temp.22" />
+        <command key="AC_TEMP_23"      value="ac.key.temp.23" />
+        <command key="AC_TEMP_24"      value="ac.key.temp.24" />
+        <command key="AC_TEMP_25"      value="ac.key.temp.25" />
+        <command key="AC_TEMP_26"      value="ac.key.temp.26" />
+        <command key="AC_TEMP_27"      value="ac.key.temp.27" />
+        <command key="AC_TEMP_28"      value="ac.key.temp.28" />
+        <command key="AC_TEMP_29"      value="ac.key.temp.29" />
+        <command key="AC_TEMP_30"      value="ac.key.temp.30" />
+
+        <!-- End Of AC Keys-->
+
+        <!-- Start Of Tv Keys-->
+        <command key="TV_ON"          value="tv.key.on"  />
+        <command key="TV_OFF"         value="tv.key.off" />
+
+        <command key="TV_VOL_UP"      value="tv.key.vol+" />
+        <command key="TV_VOL_DOWN"    value="tv.key.vol-" />
+        <command key="TV_VOL_MUTE"    value="tv.key.mute" />
+
+        <command key="TV_CH_UP"       value="tv.key.ch+" />
+        <command key="TV_CH_DOWN"     value="tv.key.ch-" />
+
+        <command key="TV_SOURCE"      value="tv.key.source" />
+        <command key="TV_PLAY"        value="tv.key.play" />
+        <command key="TV_PAUSE"       value="tv.key.pause" />
+        <command key="TV_STOP"        value="tv.key.stop" />
+        <command key="TV_REWIND"      value="tv.key.rewind" />
+        <command key="TV_FASTFOWARD"  value="tv.key.fastfoward" />
+
+        <command key="TV_ARROW_UP"    value="tv.key.arrow.up" />
+        <command key="TV_ARROW_DOWN"  value="tv.key.arrow.down" />
+        <command key="TV_ARROW_LEFT"  value="tv.key.arrow.left" />
+        <command key="TV_ARROW_RIGHT" value="tv.key.arrow.right" />
+        <command key="TV_OK"          value="tv.key.ok" />
+        <command key="TV_MENU"            value="tv.key.menu"/>
+        <command key="TV_BACK"            value="tv.key.back"/>
+
+
+        <!-- End Of Tv Keys-->
+
+                <!-- Start Of Player Keys-->
+
+        <command key="PLAYER_ON"                                value="player.key.on"  />
+        <command key="PLAYER_OFF"                               value="player.key.off"  />
+        <command key="PLAYER_ARROW_DOWN"                        value="player.key.arrow.down"  />
+        <command key="PLAYER_ARROW_UP"                          value="player.key.arrow.up"  />
+        <command key="PLAYER_ARROW_LEFT"                        value="player.key.arrow.left"  />
+        <command key="PLAYER_ARROW_RIGHT"                       value="player.key.arrow.right"  />
+        <command key="PLAYER_OK"                                value="player.key.ok"  />
+        <command key="PLAYER_PREVIOUS"                          value="player.key.previous"  />
+        <command key="PLAYER_REWIND"                            value="player.key.rewind"  />
+        <command key="PLAYER_PAUSE"                             value="player.key.pause"  />
+        <command key="PLAYER_PLAY"                              value="player.key.play"  />
+        <command key="PLAYER_STOP"                              value="player.key.stop"  />
+        <command key="PLAYER_FAST_FORWARD"                      value="player.key.fastfoward"  />
+        <command key="PLAYER_NEXT"                              value="player.key.next"  />
+        <command key="PLAYER_VOL_UP"                            value="player.key..vol+"  />
+        <command key="PLAYER_VOL_DOWN"                          value="player.key..vol-"  />
+        <command key="PLAYER_VOL_MUTE"                          value="player.key.mute"  />
+
+        <!-- End Of Player Keys-->
+
+        </command-mappings>
+
+         <component-types>
+                <component-type id="111" name="IrComponent1" appliance-type="TV">
+                <resource-path>/usr/local/smartler/config/irresource/tv_sony-msr.properties</resource-path>
+         </component-type>
+        </component-types>
+
+        <ir-blasters>
+                <!-- 
+                    Proxy ip2ir defines as a ir command sender proxy through zenith. ( recommended for zenith setup )
+                    
+                    attributes:
+                    i.   id       - mandatory  
+                    ii.  name     - mandatory
+                    iii. stb-ip   - optional - only required for multiple tv available in a room
+                    iv.  stb-guid - optional - only required for dhcpd enabled site n multiple tvs available in a room
+                    
+                    configurations example:
+                    
+                    1. for single tv in a room
+                       <proxy-ipir id="112" name="ProxyIP2IR"/>
+                       <proxy-ipir id="112" name="IR Set" ip="1.1.1.1" port="1234"/>   @ deprecated version
+                    
+                    2. for multiple tvs in a room ( if dhcp is disabled )  
+                       <proxy-ipir id="111" name="ProxyIP2IRI"  stb-ip="10.172.24.34"/>
+                       <proxy-ipir id="112" name="ProxyIP2IRII" stb-ip="10.172.24.35"/>
+                       
+                    3. for multiple tvs in a room ( if dhcp is enabled )
+                       <proxy-ipir id="111" name="ProxyIP2IRI"  stb-guid="987654321"/>
+                       <proxy-ipir id="112" name="ProxyIP2IRII" stb-guid="123456789"/>
+                       
+                       
+                    Msr ip2ir defines as a ir command sender direct to irblaster (not recommended for zenith setup )
+                    
+                    attributes:
+                    i.   id        - mandatory  
+                    ii.  name      - mandatory
+                    iii. ip        - mandatory - ir blaster ip
+                    iv.  port      - mandatory - ir blaster port (default 8899)
+                    v.   connector - ???
+                    
+                    configurations example:
+                    
+                    <msr-ipir connector="ALL" id="112" name="MSRIPIR 1"  ip="192.168.3.181" port= "8899"/> 
+                     
+                 -->
+                 
+                 <!-- <msr-ipir connector="ALL" id="112" name="MSRIPIR 1"  ip="192.168.3.181" port= "8899"/> -->
+                 <proxy-ipir id="112" name="ProxyIP2IR"/>
+        </ir-blasters>
+        <components>
+                 <component id="500" ir-blaster-id="112" component-type-id="111"/>
+        </components>
+</ir-blaster-configuration>

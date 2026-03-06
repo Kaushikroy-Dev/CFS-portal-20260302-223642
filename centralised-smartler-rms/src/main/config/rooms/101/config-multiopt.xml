@@ -1,0 +1,19 @@
+<multi-operation-mappings>
+	<!-- <Aync at Multiopt level -->
+	<multi-operation id="501" async="true"> <!--<Keycard ON> -->
+
+		<operation id="1" component="LIGHT" name="OFF"
+			initial-delay-ms="0" />
+		<operation id="2" component="LIGHT" name="OFF"
+			initial-delay-ms="500" />
+	</multi-operation>
+	<multi-operation id="502">  <!--<Keycard OFF> -->
+		<!-- <Aync at individual operation level. Don't use in a Multiopt which 
+			is already asyn=true -->
+		<operation id="1" component="LIGHT" name="ON"
+			initial-delay-ms="0" async="true" />
+		<operation id="2" component="LIGHT" name="ON"
+			initial-delay-ms="500" />
+	</multi-operation>
+	
+</multi-operation-mappings>

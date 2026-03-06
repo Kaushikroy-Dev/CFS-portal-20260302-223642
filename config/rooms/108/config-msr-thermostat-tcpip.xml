@@ -1,0 +1,18 @@
+<msr-thermostat-tcpip-configuration >
+	<switch-boards> 		
+		<board id="82310" port="8899" ip-address="10.172.23.86"/> 
+	<!--	<board id="82310" port="8899" ip-address="10.172.41.81"/> -->
+                <board id="82311" port="8899" ip-address="10.172.23.87"/>
+                 <board id="8238" port="8899" ip-address="10.172.23.88"/> 
+		<!--<board id="8238" port="8899" ip-address="10.172.41.85"/>-->
+                <board id="8239" port="8899" ip-address="10.172.23.89"/>
+	</switch-boards>
+	
+	<thermostat-mappings>
+		<thermostat id="823203" address="01" board-id="82310" min-temp="16" max-temp="32"/> <!-- [01-TC-T-16] -->
+                <thermostat id="823204" address="02" board-id="82311" min-temp="16" max-temp="32"/>
+                <thermostat id="823202" address="03" board-id="8238" min-temp="16" max-temp="32"/>
+                <thermostat id="823201" address="04" board-id="8239" min-temp="16" max-temp="32"/>
+ 	</thermostat-mappings>
+</msr-thermostat-tcpip-configuration>
+

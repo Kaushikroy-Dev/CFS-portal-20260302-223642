@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE log4j:configuration SYSTEM "g:/log4j.dtd">
+<!-- ===================================================================== -->
+<!--                                                                       -->
+<!--  Log4j Configuration                                                  -->
+<!--                                                                       -->
+<log4j:configuration xmlns:log4j="http://jakarta.apache.org/log4j/" debug="false" >
+	
+	<!-- A time/date based rolling appender -->
+	<appender name="FILE" class="org.apache.log4j.DailyRollingFileAppender">
+		<param name="File" value="/usr/local/smartler/logs/server.log"/>
+		<param name="Append" value="true"/>
+		<param name="Threshold" value="DEBUG"/>   <!-- INFO is stardard-->
+		<param name="MaxFileSize" value="10MB"/>
+		<param name="MaxBackupIndex" value="3"/>
+		<layout class="org.apache.log4j.PatternLayout">
+			<!-- The default pattern: Date Priority [Category] Message\n -->
+			<param name="ConversionPattern" value="%d %-5p [%c{4}] %m%n"/>
+		</layout>
+	</appender>
+	
+	<!-- A time/date based rolling appender -->
+	<appender name="LIBRARY" class="org.apache.log4j.DailyRollingFileAppender">
+		<param name="File" value="/usr/local/smartler/logs/library3rdParty.log"/>
+		<param name="Append" value="true"/>
+		<param name="Threshold" value="INFO"/>   <!-- INFO is stardard-->
+		<param name="MaxFileSize" value="10MB"/>
+		<param name="MaxBackupIndex" value="2"/>
+		<layout class="org.apache.log4j.PatternLayout">
+			<!-- The default pattern: Date Priority [Category] Message\n -->
+			<param name="ConversionPattern" value="%d %-5p [%c{4}] %m%n"/>
+		</layout>
+	</appender>
+	
+	<!-- Appender for error messages -->
+	<appender name="ERROR" class="org.apache.log4j.DailyRollingFileAppender">
+		<param name="File" value="/usr/local/smartler/logs/error.log"/>
+		<param name="Append" value="true"/>
+		<param name="Threshold" value="ERROR"/>
+		<param name="MaxFileSize" value="100MB"/>
+		<param name="MaxBackupIndex" value="1"/>
+		<layout class="org.apache.log4j.PatternLayout">
+			<param name="ConversionPattern" value="%d %-5p [%c] %m%n"/>
+		</layout>
+	</appender>
+			
+	<!-- ============================== -->
+	<!-- Append messages to the console -->
+	<!-- ============================== -->
+	<appender name="CONSOLE" class="org.apache.log4j.ConsoleAppender">
+		<param name="Target" value="System.out"/>
+		<param name="Threshold" value="INFO"/>
+		<layout class="org.apache.log4j.PatternLayout">
+			<!-- The default pattern: Date Priority [Category] Message\n -->
+			<param name="ConversionPattern" value="%d{ABSOLUTE} %-5p [%c{1}] %m%n"/>
+		</layout>
+		<filter class="org.apache.log4j.varia.StringMatchFilter">
+			<param name="StringToMatch" value="Coyote"/>
+		</filter>
+		<filter class="org.apache.log4j.varia.DenyAllFilter"/>
+	</appender>
+	
+	<!-- =========================== -->
+	<!-- Server/APP Limit categories -->
+	<!-- =========================== -->
+	<!-- Limit the org.apache category to INFO as its INFO is verbose -->
+			
+	<category name="javax">
+		<priority value="INFO"/>
+        <appender-ref ref="LIBRARY"/>		
+	</category>
+	
+	<category name="org">
+		<priority value="INFO"/>
+        <appender-ref ref="LIBRARY"/> 		
+	</category>
+
+	<category name="io.undertow">
+		<priority value="INFO"/>
+        <appender-ref ref="LIBRARY"/>	
+	</category>
+	
+	<category name="undertow">
+		<priority value="INFO"/>
+		<appender-ref ref="LIBRARY"/>      	
+	</category>
+	
+	
+	<!-- Limit Spring Framework categories to INFO -->
+	<category name="org.springframework">
+		<priority value="WARN"/>
+        <appender-ref ref="LIBRARY"/>	
+	</category>
+
+		
+	
+	<!-- now all will come in debug mode. we have to brake this declaration in domain and service lavel -->
+	<category name="com.msr.rms">     <!-- INFO is stardard -->
+		<priority value="DEBUG" />     
+	</category>
+		
+	
+	<!-- ======================= -->
+	<!-- Setup the Root category -->
+	<!-- ======================= -->
+	<root>
+		<appender-ref ref="FILE"/>
+		<appender-ref ref="ERROR"/>
+		<appender-ref ref="CONSOLE"/>     
+	</root>
+</log4j:configuration>
+

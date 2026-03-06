@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<msr-security-service-tcpip-configuration port="8899" connection-availability-check-interval-sec="10">
+	
+	<switch-boards> 		
+		<board id="01" ip-address="172.16.0.210" keep-alive-enable="true"/>
+		<board id="02" ip-address="172.16.0.203"/>
+	</switch-boards>
+
+	<security-service-mappings-tcpip>
+		<service type="PANIC" id="1" address="01" board-id="01"/>
+		<service type="PANIC" id="2" address="02" board-id="01"/> 
+		<service type="PANIC" id="3" address="03" board-id="01"/>      
+		<service type="GAS" id="4" address="04" board-id="01"/>  
+		<service type="DOOR-SENSOR" id="5" address="05" board-id="01"/> 
+		
+		<service type="PANIC" id="6" address="01" board-id="02"/> 
+		<service type="PANIC" id="7" address="02" board-id="02"/>  
+    	</security-service-mappings-tcpip>
+		
+</msr-security-service-tcpip-configuration>

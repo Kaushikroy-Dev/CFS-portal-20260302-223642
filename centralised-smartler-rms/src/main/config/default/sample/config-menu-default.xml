@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<smartler-dynamic-menu no-voice-command="true">
+    <menus>
+        <menu name="ITC HOTELS" img="" type="0" editable="true">
+            <menu name="Living Room" img="" type="0" editable="true">
+                <component id="1" type="LIGHT" camera-ip="none" name="Entry Foyer" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="2" type="LIGHT" camera-ip="none" name="Ceiling Studio" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="3" type="LIGHT" camera-ip="none" name="Chandelier" visible="true" img="/images/rms/chandelier.png"/>
+                <component id="4" type="LIGHT" camera-ip="none" name="Study Table Lamp" visible="true" img="/images/rms/readinglamp.png"/>
+                <component id="5" type="LIGHT" camera-ip="none" name="Decorative Lamp" visible="true" img="/images/rms/floorlamp.png"/>
+                <component id="15" type="LIGHT" camera-ip="none" name="Foyer" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="6" type="LIGHT" camera-ip="none" name="Wardrobe Light" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="12" type="LIGHT" camera-ip="none" name="Vanity Light" visible="true" img="/images/rms/vanity-light.png"/>
+                <component id="13" type="LIGHT" camera-ip="none" name="Bathroom Ceiling" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="44" type="AIR_CONDITION" camera-ip="none" name="Living AC" visible="true"/>
+                <component id="22" type="CAMERA" subType="CAMERA_AND_DOOR" camera-ip="http://10.172.166.1:8080/?action=stream" name="Cam" visible="true"/>
+                <component id="222" type="CAMERA" subType="CAMERA_AND_DOOR" camera-ip="rtsp://10.172.238.110:554/user=admin_password=tlJwpbo6_channel=1_stream=0.sdp?real_stream" name="Cam" visible="true"/>
+                <component id="172" type="MULTI_OPT" camera-ip="none" name="Good Night" visible="true"/>
+                <component id="171" type="MULTI_OPT" camera-ip="none" name="Bright" visible="true"/>
+                <component id="170" type="MULTI_OPT" camera-ip="none" name="Cinema" visible="true"/>
+                <component id="174" type="MULTI_OPT" camera-ip="none" name="Dining" visible="true"/>
+                <component id="173" type="MULTI_OPT" camera-ip="none" name="Responsible Luxury" visible="true"/>
+                <component id="501" type="IR_BLASTER" subType="Tv" camera-ip="none" name="IR TV" visible="false"/>
+            </menu>
+            <menu name="Bedroom" img="" type="0" editable="true">
+                <component id="7" type="LIGHT" camera-ip="none" name="Centre Spot Light" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="16" type="LIGHT" camera-ip="none" name="Bedroom Ceiling" visible="true" img="/images/rms/ceilingspot_a.png"/>
+                <component id="8" type="LIGHT" camera-ip="none" name="Reading Left" visible="true" img="/images/rms/bed-reading-light.png"/>
+                <component id="9" type="LIGHT" camera-ip="none" name="Reading Right" visible="true" img="/images/rms/bed-reading-light.png"/>
+                <component id="10" type="LIGHT" camera-ip="none" name="Wall Scone left" visible="true"  img="/images/rms/wallscone.png"/>
+                <component id="11" type="LIGHT" camera-ip="none" name="Wall Scone Right" visible="true"  img="/images/rms/wallscone.png"/>
+                <component id="14" type="LIGHT" camera-ip="none" name="Night Light" visible="true" img="/images/rms/nightlight.png"/>
+                <component id="144" type="AIR_CONDITION" camera-ip="none" name="Bedroom AC" visible="true"/>
+                <component id="500" type="IR_BLASTER" subType="Tv" camera-ip="none" name="IR TV" visible="false"/>
+                <component id="114" type="MULTI_OPT" camera-ip="none" name="Good Night" visible="true"/>
+                <component id="115" type="MULTI_OPT" camera-ip="none" name="Bright" visible="true"/>
+                <component id="116" type="MULTI_OPT" camera-ip="none" name="Cinema" visible="true"/>
+                <component id="118" type="MULTI_OPT" camera-ip="none" name="Responsible Luxury" visible="true"/>
+                <component id="150" type="MULTI_OPT" camera-ip="none" name="Morning Turndown Mode" visible="false"/>
+                <component id="151" type="MULTI_OPT" camera-ip="none" name="Evening Turndown mode" visible="false"/>
+                <component id="153" type="MULTI_OPT" camera-ip="none" name="KeyCard Off" visible="false"/>
+            </menu>
+        </menu>
+        <menu name="Utility" type="2" editable="false">
+            <component id="DND" type="SERVICE" subType="DND" name="Do Not Disturb" visible="true"/>
+            <component id="MUR" type="SERVICE" subType="MUR" name="Make Your Room" visible="true"/>
+            <component id="GLOBAL-MASTER-ON" type="MULTI_OPT" master-type="master-on" name="MASTER-ON" visible="true"/>
+            <component id="GLOBAL-MASTER-OFF" type="MULTI_OPT" master-type="master-off" name="MASTER-OFF" visible="true"/>
+            <component id="IGNORE-BELL" type="SERVICE" subType="IGNORE-BELL" visible="true"/>
+            <component id="DOORBELL" type="SERVICE" subType="DOORBELL" visible="true"/>
+            <component id="LAUNDRY" type="VALLAY-SERVICE" subType="LAUNDRY" name="Laundry" visible="true"/>
+            <component id="SERVICE" type="VALLAY-SERVICE" subType="SERVICE" name="Service" visible="true"/>
+        </menu>
+    </menus>
+    <comp-feedback-guide>
+        <comp type="LIGHT" feedback-available="true" />
+        <comp type="DRAPE" feedback-available="false" />
+        <comp type="CEILING_FAN" feedback-available="true" />
+        <comp type="AIR_CONDITION" feedback-available="true" />
+        <comp type="MULTI-OPT" feedback-available="false" />
+        <comp type="SCENE" feedback-available="false" />
+        <comp type="DOOR" feedback-available="true" />
+        <comp type="IR_BLASTER" feedback-available="false" />
+        <comp type="SECURITY-SERVICE" feedback-available="true" />
+        <comp type="CAMERA" feedback-available="true" />
+        <comp type="SERVICE" item-wise-availability="true">
+            <item id="DND" feedback-available="true"/>
+            <item id="MUR" feedback-available="true"/>
+            <item id="GLOBAL-MASTER-ON" feedback-available="false"/>
+            <item id="GLOBAL-MASTER-OFF" feedback-available="false"/>
+            <item id="LAUNDRY" feedback-available="false"/>
+            <item id="SERVICE" feedback-available="false"/>
+            <item id="IGNORE-BELL" feedback-available="true"/>
+            <item id="DOORBELL" feedback-available="true"/>
+        </comp>
+    </comp-feedback-guide>
+</smartler-dynamic-menu>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<knx-tcp-configuration>
+	<server-ip>172.16.0.231</server-ip>
+	<local-bind-ip>10.172.0.111</local-bind-ip>
+	<port>3671</port>
+	
+    <light-mappings>
+		<light id="01" switch-address="0/0/1"  switch-feedback-address="0/0/4"  dimming-address="0/0/3"  dimming-feedback-address="0/0/5" />
+        <light id="02" switch-address="0/0/8"  switch-feedback-address="0/0/11" dimming-address="0/0/10" dimming-feedback-address="0/0/12"/>
+        <light id="03" switch-address="0/0/13" switch-feedback-address="0/0/16" dimming-address="0/0/15" dimming-feedback-address="0/0/17"/>
+        <light id="04" switch-address="0/0/18" switch-feedback-address="0/0/21" dimming-address="0/0/20" dimming-feedback-address="0/0/22"/>		  
+	</light-mappings>
+	
+	<drape-mappings>
+		<drape id="01" open-close-address="0/0/7" stop-address="0/0/6"/>          		  
+	</drape-mappings>
+	
+	<door-mappings lock-interval-sec="8">
+	    <door id="01" switch-address="0/0/1"/>	  
+	</door-mappings>
+	
+	<ceiling-fan-mappings>
+		<ceiling-fan  id="18" switch-address="1/3/0" switch-feedback-address="1/3/1" speed-set-address="1/3/2" speed-feedback-address="1/3/3"/>   		  
+	</ceiling-fan-mappings>
+	
+	<!--ac-coolmaster-mappings>
+	    <coolmaster id="01" on-off-address="1/3/0" on-off-feedback-address="1/3/1" temp-setting-address="1/3/2" temp-setting-feedback-address="1/3/3" default-temp="25" />
+	</ac-coolmaster-mappings-->
+	
+	<thermostat-mappings>
+	    <thermostat id="01" on-off-address="1/0/0" fan-low-address="1/0/1" fan-mid-address="1/0/2" fan-high-address="1/0/3" fan-initial-feedback-address="1/0/4" fan-feedback-address="1/0/5" default-fan-speed="" temp-address="1/0/6" temp-feedback-address="1/0/7" heat-cool-address="0/1/8" heat-feedback-address="0/1/9" cool-feedback-address="0/1/10" temp-change-step="0.5"/>
+	</thermostat-mappings>
+	
+	<scene-mappings>
+	    <scene id="01" switch-address="0/0/1" />	  
+	</scene-mappings>
+	
+	<service-mappings>
+		<service id="DND" switch-address="0/0/21" switch-feedback-address="0/0/22" />
+        <service id="MUR" switch-address="0/0/23" switch-feedback-address="0/0/24"/>
+         <service id="IGNORE-BELL" switch-feedback-address="" ignorebell-blinking-counter="10" ignorebell-blinking-in-millisec="600"/>
+         <service id="DOORBELL" switch-address="0/0/32" switch-feedback-address="0/0/33"/>
+	</service-mappings>
+	
+	<key-card-mapping id="01" switch-feedback-address="0/0/4">
+		<key-card operation="ON">
+			<multi-operation id="01"/>
+			<multi-operation id="02"/>
+		</key-card>
+		
+		<key-card operation="OFF">
+			<multi-operation id="03"/>
+			<multi-operation id="04"/>
+		</key-card>
+	</key-card-mapping>
+</knx-tcp-configuration>

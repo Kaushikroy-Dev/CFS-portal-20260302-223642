@@ -1,0 +1,72 @@
+html, body {
+	margin:0;
+	padding:0;
+}
+.container {
+	width:100%;
+	float:left;	
+}
+.box {
+	width:25%;
+	float:left;
+}
+.boxcontent {
+	padding:0;
+	margin:5px;
+	border:3px solid #FFFFFF;
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:14px;
+	font-weight:normal;
+	clear:both;
+	overflow:hidden;
+	background: #fff;
+	box-shadow:1px 1px 2px #979797;
+	border-radius:50px;
+}
+.boxcontent div label {
+	display:block;
+	padding:11px 10px;
+	font-weight:bold;
+	white-space: nowrap; 
+	overflow: hidden;
+  	text-overflow: ellipsis; 
+	text-transform:uppercase;
+}
+.boxcontent div.btnstatus {
+	width:15%;
+	float:left;
+	text-align:center;
+	padding:12px 0 0 0;
+	background:#ffffff;
+}
+.boxcontent div.btnstatus img {
+	width:65%;
+	display:inline-block;
+}
+.boxcontent div.btninfo {
+	width:84%;
+	float: right;
+	padding:3% 0;
+	background:#ffbdb8;
+}
+.boxcontent.green div.btninfo {
+	/*background:#abdb92;*/
+	color:#016012;
+	background: rgb(171,219,146);
+	background: linear-gradient(180deg, rgba(171,219,146,1) 0%, rgba(220,250,204,1) 100%);
+	border-left:1px solid #9fd78a;
+}
+.boxcontent.red div.btninfo {
+	/*background:#f0c2b3;*/
+	color:#c6180f;
+	background: rgb(240,194,179);
+	background: linear-gradient(180deg, rgba(240,194,179,1) 0%, rgba(251,227,218,1) 100%);
+	border-left:1px solid #efbaaa;
+}
+.boxcontent.gray div.btninfo {
+	/*background:#e3e3e3;*/
+	color:#797878;
+	background: rgb(217,217,217);
+	background: linear-gradient(180deg, rgba(217,217,217,1) 0%, rgba(245,244,244,1) 100%);
+	border-left:1px solid #c5c5c5;
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dashboard-component-configuration>
+	<component-mappings>
+		<component name="LIGHT"/>
+		<!--<component name="MULTI_OPT"/>-->
+		<!-- <component name="CURTAIN"/>-->
+		<!--<component name="CAMERA"/>-->
+		<!--<component name="FAN"/>-->
+		<!--<component name="IR_BLASTER"/>-->
+		<!--<component name="SCENE"/>-->
+		<!--<component name="DOOR"/>-->
+		<!--<component name="RINGER"/>-->
+		<!--<component name="MSRTHERMOSTAT"/>-->
+		<component name="AIR_CONDITION"/>
+		<component name="SERVICE"/>
+		<component name="VALLAY-SERVICE"/>
+		<component name="KEYCARD"/>
+	</component-mappings>
+</dashboard-component-configuration>

@@ -1,0 +1,273 @@
+<html>
+<head>
+    <title>SmartlerWebSockets</title>
+    
+</head>
+<body>
+    
+<h1>Welcome!</h1>
+<span>Message: <div id="response"></div></span>
+<!-- <script src="jquery-1.8.3.js" type="text/javascript" /> -->
+<script type="text/javascript">
+   
+       var container = document.getElementById('response');
+       //var ws = new WebSocket('ws://172.16.0.222:8002/ws');
+       //var ws = new WebSocket('ws://172.16.0.222:8002/smartler/connect');
+//       var ws = new WebSocket('ws://172.16.0.222:8002/smartler/UUID0000001/connect');
+//        var ws = new WebSocket('ws://172.16.25.155:8002/smartler/UUID0000001/connect');
+       var ws = new WebSocket('ws://172.16.0.222:8002/smartler/UUID0000001/connect');
+       ws.onmessage = function(e) 
+       {        
+          container.innerHTML = e.data;
+       }
+    
+       function mood()
+       {
+              var object = {comp:"MULTI_OPT", opt:"MULTI_OPT"};
+              object.id=document.getElementById('moodId').value;
+              console.log(object);  
+	          ws.send(JSON.stringify(object));              
+       }
+       
+       function light(opt)
+       {
+    	      
+              var object = {comp:"LIGHT"};
+              object.opt = opt;
+              object.id = document.getElementById('lightId').value;;
+              
+              if(opt === 'DIM')
+              {
+            	  object.val = document.getElementById('dimVal').value;;
+              }
+              console.log(object);  
+	          ws.send(JSON.stringify(object));
+              
+       }
+       
+      
+       function drape(opt)
+       {
+            var object = {comp:"DRAPE"};
+            object.opt = opt   
+            object.id = document.getElementById('drapeId').value;
+            
+            console.log(object);  
+	        ws.send(JSON.stringify(object));
+              
+       }
+
+	function door(opt)
+       {
+            var object = {comp:"DOOR"};
+            object.opt = opt   
+            object.id = document.getElementById('doorId').value;
+            
+            console.log(object);  
+	        ws.send(JSON.stringify(object));
+              
+       }
+       
+       function fan(opt, optVal)
+       {            
+            var object = {comp:"CEILING_FAN"};
+            object.id  = document.getElementById('fanId').value;
+            object.opt = opt;
+            if(optVal)
+             object.val = optVal;
+            
+            console.log(object);  
+	        ws.send(JSON.stringify(object));
+              
+       }
+       
+       function ac(opt, value)
+       {            
+            var object = {comp:"AIR_CONDITION"};
+            object.id  = document.getElementById('acId').value;
+            object.opt = opt;
+            if(object.opt === 'SET_TEMP')
+             object.val = document.getElementById('tempVal').value;
+            else
+              object.val = value;
+            
+            console.log(object);  
+	        ws.send(JSON.stringify(object));
+              
+       }
+       function status(comp, opt)
+       {            
+            var object = {};
+            object.comp= comp;            
+            object.opt = opt;       
+            
+            console.log(object);  
+	        ws.send(JSON.stringify(object));
+              
+       }
+       
+       function serviceApi(apiId)
+       {
+       	    var object = {};
+            object.comp = "json";            
+            object.opt  = "SERVICE_API";
+            object.id   = apiId;    
+            
+            console.log(object);  
+	        ws.send(JSON.stringify(object));
+       }
+       
+       function singleCmd(comp)
+       {
+           var object = {};
+            object.comp= comp;            
+            object.opt = 'TOGGLE'; 
+            
+            console.log(object);  
+	        ws.send(JSON.stringify(object));
+       }
+       
+       function scene()
+       {            
+            var object = {comp:"SCENE"};
+            
+            object.id = document.getElementById('sceneId').value
+            object.opt = "ON";
+            
+            console.log(object);  
+	        ws.send(JSON.stringify(object));
+              
+       }
+       
+       function sendIr()
+       {
+           var obj = {comp:'IR_BLASTER'};
+         
+           obj.opt  = document.getElementById('commandName').value;
+           obj.id   = document.getElementById('componentId').value;
+           
+           console.log(obj);  
+	       ws.send(JSON.stringify(obj));	
+       }
+       
+      
+</script>
+
+</br>
+</br>
+<fieldset>
+   <legend>Light</legend>
+   <input type="text" value="01" id="lightId" size="5"/> &nbsp;&nbsp;
+   <input type="button" value="Light(ON)" onClick="light('ON');"/>&nbsp;&nbsp;
+   <input type="button" value="Light(OFF)" onClick="light('OFF');"/>&nbsp;&nbsp;
+   <input type="button" value="Light(DIM)" onClick="light('DIM');"/>&nbsp;&nbsp;<input type="text" value="20" id="dimVal" size="5"/>&nbsp;&nbsp;
+  </fieldset>
+</br>
+
+<fieldset>
+   <legend>Door</legend>
+   <input type="text" value="01" id="doorId" size="5"/> &nbsp;&nbsp;
+   <input type="button" value="Door (OPEN)" onClick="door('OPEN');"/>&nbsp;&nbsp;
+   <input type="button" value="Door (LOCK)" onClick="door('LOCK');"/>&nbsp;&nbsp;
+</fieldset>
+</br>
+
+
+
+<fieldset>
+   <legend>Curtain</legend>
+   <input type="text" value="01" id="drapeId" size="5"/> &nbsp;&nbsp;
+   <input type="button" value="Drape (OPEN)" onClick="drape('OPEN');"/>&nbsp;&nbsp;
+   <input type="button" value="Drape (CLOSE)" onClick="drape('CLOSE');"/>&nbsp;&nbsp;
+   <input type="button" value="Drape (STOP)" onClick="drape('STOP');"/></br>
+</fieldset>
+</br>
+
+<fieldset>
+   <legend>Ceiling Fan:</legend>
+   <input type="text" value="01" id="fanId" size="5"/> &nbsp;&nbsp;
+   <input type="button" value="FanI (ON)"  onClick="fan('ON');"/>&nbsp;&nbsp;
+   <input type="button" value="FanI (LOW)" onClick="fan('SPEED', 'LOW');"/>&nbsp;&nbsp;
+   <input type="button" value="FanI (MID)" onClick="fan('SPEED', 'MID');"/>&nbsp;&nbsp;
+   <input type="button" value="FanI (OFF)" onClick="fan('OFF');"/></br>
+</fieldset>
+</br>
+
+<fieldset>
+   <legend>Air Condition:</legend>
+   <input type="text" value="01" id="acId" size="5"/> &nbsp;&nbsp;
+   <input type="button" value="AC (ON)"       onClick="ac('ON');"/>&nbsp;&nbsp;
+   <input type="button" value="AC (OFF)"      onClick="ac('OFF');"/>&nbsp;&nbsp;   
+   <input type="button" value="AC (TEMP INC)" onClick="ac('INC_TEMP', '');"/>&nbsp;&nbsp;
+   <input type="button" value="AC (TEMP DEC)" onClick="ac('DEC_TEMP', '');"/>&nbsp;&nbsp;
+   <input type="button" value="AC (SET TEMP)" onClick="ac('SET_TEMP' , '');"/>&nbsp;&nbsp;<input type="text" value="20" id="tempVal" size="5"/>&nbsp;&nbsp;
+   <input type="button" value="AC (FAN LOW"   onClick="ac('FAN_SPEED', 'LOW');"/>&nbsp;&nbsp;
+   <input type="button" value="AC (FAN MED)"  onClick="ac('FAN_SPEED', 'MID');"/>&nbsp;&nbsp;
+   <input type="button" value="AC (FAN HIGH)" onClick="ac('FAN_SPEED', 'HIGH');"/>&nbsp;&nbsp;
+</fieldset>
+</br>
+
+<fieldset>
+    <legend>Mood:</legend>
+    <input type="text" value="01" id="moodId" size ="5"/>&nbsp;&nbsp;
+    <input type="button" value="MOOD (Multi Operation)"  onClick="mood();"/>
+</fieldset>
+</br>
+
+<fieldset>
+    <legend>Scene:</legend>
+    <input type="text" value="01" id="sceneId" size ="5"/>&nbsp;&nbsp;
+    <input type="button" value="SCENE"  onClick="scene();"/>
+</fieldset>
+</br>
+
+<fieldset>
+    <legend>Mood Schedular:</legend>
+    <input type="text" value="01" id="sceneTimeDayId" size ="5"/>&nbsp;&nbsp;
+    <input type="text" value="00:00" id="timeOfDay" size ="5"/>&nbsp;&nbsp;
+    <input type="button" id="moodSchedular" name="moodSchedular" value="Set Mood"/>
+</fieldset>
+</br>
+
+<fieldset>
+    <legend>IrBlaster:</legend>
+    <input type="text" value="01" id="componentId" size ="5"/>&nbsp;&nbsp;
+    
+    <select id="commandName">
+	  <option value="AC_ON">AC_ON</option>
+	  <option value="AC_OFF">AC_OFF</option>
+	  <option value="AC_TEMP_INC">AC_TEMP_INC</option>
+	  <option value="AC_TEMP_DEC">AC_TEMP_DEC</option>
+	  
+	  <option value="TV_ON">TV_ON</option>
+	  <option value="TV_OFF">TV_OFF</option>
+	  <option value="TV_CH_UP">TV_CH_UP</option>
+	  <option value="TV_CH_DOWN">TV_CH_DOWN</option>
+    </select>&nbsp;&nbsp;
+    
+    <input type="button" value="SEND IR"  onClick="sendIr();"/>
+</fieldset>
+</br>
+	
+<fieldset>
+   <legend>Status:</legend>
+   <input type="button" value="Light Status"  onClick="status('LIGHT', 'STATUS');"/>
+   <input type="button" value="AC Status"     onClick="status('AIR_CONDITION', 'STATUS');"/>
+</fieldset>
+<br>
+
+<br>
+<input type="button" value="Service API Handheld Menu"     onClick="serviceApi('handheld-menu-service-api');"/>
+
+<br>
+<input type="button" value="Honeywell / Leo DND"     onClick="singleCmd('DND');"/>
+<input type="button" value="Honeywell / Leo MUR"     onClick="singleCmd('MUR');"/>
+<input type="button" value="Leo LAUNDARY"     onClick="singleCmd('LAUNDARY');"/>
+
+<!-- <input type="button" value="Leo DND"     onClick="singleCmd('DND');"/> -->
+<!-- <input type="button" value="Leo SERVICE"     onClick="singleCmd('SERVICE');"/> -->
+
+
+</br>
+</body>
+</html>

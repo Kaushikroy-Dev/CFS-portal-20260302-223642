@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<pamba-configuration>
+    	<controller port-name="/dev/ttyS4">
+			<feedback-mappings>
+				<feed-back switch-id="1" byte-pos="2" bit-pos="3" bit-length="1" /> <!--Reading right -->
+				<feed-back switch-id="2" byte-pos="2" bit-pos="2" bit-length="1" /> <!--Reading left -->
+				<feed-back switch-id="3" byte-pos="2" bit-pos="7" bit-length="1" /> <!--Bed right -->
+				<feed-back switch-id="4" byte-pos="2" bit-pos="6" bit-length="1" /> <!--Reading left -->
+				<feed-back switch-id="5" byte-pos="4" bit-pos="4" bit-length="1" /> <!--Writing Desk -->
+				<feed-back switch-id="6" byte-pos="3" bit-pos="4" bit-length="1" /> <!--Night Lamp -->
+				<feed-back switch-id="7" byte-pos="5" bit-pos="4" bit-length="1" /> <!--Master Bath -->
+				<feed-back switch-id="8" byte-pos="5" bit-pos="5" bit-length="1" /> <!--Ceiling -->
+		
+				<feed-back switch-id="DND" byte-pos="5" bit-pos="2" bit-length="1" /> <!-- DND -->
+				<feed-back switch-id="MUR" byte-pos="5" bit-pos="3" bit-length="1" /> <!-- MUR -->
+				<feed-back switch-id="DOORBELL" byte-pos="5" bit-pos="6" bit-length="1" /> <!-- Door Bell -->
+				
+				<feed-back switch-id="11" whole-byte-pos="7" mantissa-byte-pos="9" fan-speed-byte-pos="6" fan-speed-bit-pos="3" fan-speed-bit-length="4"/> <!-- AC  -->
+				<feed-back switch-id="50" whole-byte-pos="2" mantissa-byte-pos="26" fan-speed-byte-pos="22" fan-speed-bit-pos="3" fan-speed-bit-length="4"/><!-- GPS BED ROOM AC -->
+				<feed-back switch-id="30" byte-pos="5" bit-pos="5" bit-length="1" /> <!--Door -->
+				<feed-back switch-id="20" byte-pos="5" bit-pos="1" bit-length="1" /> <!--KeyCard -->
+			</feedback-mappings>
+
+			<light-mappings>
+				<light id="1" on-command="BB0601E00458" off-command="BB0601E10459" /> <!--Reading right -->
+				<light id="2" on-command="BB0601E0025E" off-command="BB0601E1025F" /> <!--Reading left -->
+				<light id="3" on-command="BB0601E0401C" off-command="BB0601E1401D" /> <!--Bed right -->	
+				<light id="4" on-command="BB0601E0207C" off-command="BB0601E1207D" /> <!--Bed left -->	
+				<light id="5" on-command="BB0602E0401F" off-command="BB0602E1401E" /> <!--Writing Desk -->
+				<light id="6" on-command="BB0602E0025D" off-command="BB0602E1025C" /> <!--Night Lamp -->	
+				<light id="7" on-command="BB0603E10857" off-command="BB0603E00856" /> <!--Master Bath -->
+				<light id="8" on-command="DD06120123EB" off-command="DD06CC141310" /> <!--Ceiling -->
+		    </light-mappings>
+
+	    	<ac-mappings>
+				<air-condition id="11" fan-off="BB0600E2C19E" fan-low="BB0600E2C29D" fan-mid="BB0600E2C39C" fan-high="BB0600E2C49B" set-temp-prefix="BB0605" temp-change-step="0.5" min-temp="18" max-temp="28" min-max-temp-override="true"/>
+	    		<air-condition id="11" fan-off="BB0600E2C19E" fan-low="BB0600E2C29D" fan-mid="BB0600E2C39C" fan-high="BB0600E2C49B" set-temp-prefix="BC0606" temp-change-step="0.5" min-temp="18" max-temp="28" min-max-temp-override="true"/>  <!-- GPS LIVING ROOM -->
+	    		
+	    	</ac-mappings>
+
+			<scene-mappings>
+				<scene id="21" command="DD06DE033301"/>	  <!-- Bright -->						
+				<scene id="22" command="DD06C0000302"/>	 <!-- Cinema -->
+				<scene id="23" command="DD0612012303"/>	<!-- Dining -->
+				<scene id="24" command="DD060C001304"/>	 <!--Reading-->						
+			</scene-mappings>
+
+			<service-mappings>
+				<service id="DND" on-command="BB0603E0025C" off-command="BB0603E1025C" /> <!--DND -->
+				<service id="MUR" on-command="BB0603E0045A" off-command="BB0603E1045A" />  <!-- MUR -->
+				<service id="DOORBELL"/>  <!-- DOORBELL no command due to only feedback need to handle-->
+				<service id="IGNORE-BELL" ignorebell-blinking-counter="10" ignorebell-blinking-in-millisec="600"/>
+			</service-mappings>
+			
+			<door-mappings lock-interval-sec="">
+				<door id="30" on-command="BB0605E90150" buzzer-command="BB0601E80155"/> <!-- Normal Room -->
+				<!--door id="30" on-command="BB0605E90150" off-command="" buzzer-command="BB0601E80155" buzzer-off-command="" buzzer-interval-sec=""/ --> <!-- GPS/PS Room -->
+			</door-mappings>
+			
+			<key-card-mapping id="20">
+				<key-card operation="ON">
+					<multi-operation id="8"/>
+				</key-card>
+				
+				<key-card operation="OFF">
+					<multi-operation id="9"/>
+				</key-card>
+			</key-card-mapping>
+				  
+		</controller>
+		
+		<!--controller id="2" port="/dev/ttyACM1">
+			<feedback-mappings>
+				<feed-back switch-id="51" byte-pos="2" bit-pos="7" bit-length="1" /> <Table Lamp -->
+				<!--feed-back switch-id="52" byte-pos="3" bit-pos="7" bit-length="1" /> <CENDILEAR -->
+				<!--feed-back switch-id="53" byte-pos="3" bit-pos="4" bit-length="1" /> <STUDY ROOM -->
+				<!--feed-back switch-id="54" byte-pos="3" bit-pos="0" bit-length="1" /> <Floor Lamp -->
+				<!--feed-back switch-id="55" byte-pos="4" bit-pos="5" bit-length="1" /> <VESTIBALE -->
+				<!--feed-back switch-id="55" byte-pos="4" bit-pos="3" bit-length="1" /> <STUDY CORIDORE -->
+				<!--feed-back switch-id="56" byte-pos="4" bit-pos="2" bit-length="1" /> <Cealing -->
+				<!--feed-back switch-id="55" byte-pos="5" bit-pos="0" bit-length="1" /> <GOOD NIGHT -->
+			<!--/feedback-mappings>
+
+			<light-mappings>
+				<light id="51" on-command="DD06D0100318" off-command="DD061CE33F1B" /> <Table Lamp -->
+				<!--light id="52" on-command="BB0602E0104F" off-command="BB0602E1104E" /> <-CENDILEAR -->
+				<!--light id="53" on-command="DD061C1013C4" off-command="DD06D0E32FC7" /> <STUDY ROOM -->	
+				<!--light id="54" on-command="BB0601E080DC" off-command="BB0601E180DD" /> <Floor Lamp -->	
+				<!--light id="55" on-command="DD06101123F9" off-command="DD06DCE21FFA" /> <VESTIBALE -->
+				<!--light id="56" on-command="BB0602E0207F" off-command="BB0602E1207E" /> <STUDY CORIDORE -->	
+				<!--light id="57" on-command="BB0603E0207E" off-command="BB0603E1207F" /> <Cealing -->
+				<!--light id="58" on-command="BB0603E1015E" off-command="BB0603E0015F" /> <GOOD NIGHT-->
+		    	<!--/light-mappings>
+			<ac-mappings>
+				<air-condition id="91" fan-off="BB0600E2C19E" fan-low="BB0600E2C29D" fan-mid="BB0600E2C39C" fan-high="BB0600E2C49B" set-temp-prefix="BB0605" set-temp-suffix="BB0600FF0042"/>
+	    	</ac-mappings>
+		</controller-->
+</pamba-configuration>

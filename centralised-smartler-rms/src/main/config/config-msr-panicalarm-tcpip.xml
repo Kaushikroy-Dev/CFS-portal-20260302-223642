@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<msr-panicalarm-tcpip-configuration  port="8899" connection-availability-check-interval-sec="10">
+	<switch-boards> 		
+		<board id="01" ip="10.172.110.80" keep-alive-enable="true"/>
+		<!--
+		<board id="02" ip="172.16.0.202" keep-alive-enable="true"/>
+		<board id="03" ip="172.16.0.203" keep-alive-enable="true"/>
+		-->
+	</switch-boards>
+	<alarm-panels> 		
+		<alarm-panel id="111" ip="10.172.110.81" keep-alive-enable="true"/>
+		<!--
+		<alarm-panel id="112" ip="172.16.0.205" keep-alive-enable="true"/>
+		-->
+	</alarm-panels>
+	<ext-relay-boards> 		
+		<board id="201" ip="10.172.110.81" switch-count = "8" keep-alive-enable="true" multi-command-support="true"/>
+		<board id="202" ip="10.172.110.82" switch-count = "8" keep-alive-enable="true"/>		
+	</ext-relay-boards>
+	<panic-alarm-mappings>
+		<panic-alarm-mapping id="1"  address="01" board-id="01" alarm-panel-id="111" alarm-light-address="01" ext-relay-board-id="201" ext-relay-address="01"/>
+		<panic-alarm-mapping id="2"  address="02" board-id="01" alarm-panel-id="111" alarm-light-address="02" ext-relay-board-id="201" ext-relay-address="02"/>
+		<panic-alarm-mapping id="3"  address="03" board-id="01" alarm-panel-id="111" alarm-light-address="03" ext-relay-board-id="201" ext-relay-address="03"/>
+		<panic-alarm-mapping id="4"  address="04" board-id="01" alarm-panel-id="111" alarm-light-address="04" ext-relay-board-id="201" ext-relay-address="04"/>
+		<panic-alarm-mapping id="5"  address="05" board-id="01" alarm-panel-id="111" alarm-light-address="05" ext-relay-board-id="201" ext-relay-address="05"/>
+		<panic-alarm-mapping id="6"  address="06" board-id="01" alarm-panel-id="111" alarm-light-address="06" ext-relay-board-id="201" ext-relay-address="06"/>
+		<panic-alarm-mapping id="7"  address="07" board-id="01" alarm-panel-id="111" alarm-light-address="07" ext-relay-board-id="202" ext-relay-address="01"/>
+		<panic-alarm-mapping id="8"  address="08" board-id="01" alarm-panel-id="111" alarm-light-address="08" ext-relay-board-id="202" ext-relay-address="02"/>
+		<panic-alarm-mapping id="9"  address="09" board-id="01" alarm-panel-id="111" alarm-light-address="09"/>
+		<panic-alarm-mapping id="10"  address="10" board-id="01" alarm-panel-id="111" alarm-light-address="10"/>
+		<panic-alarm-mapping id="11"  address="11" board-id="01" alarm-panel-id="111" alarm-light-address="11" ext-relay-board-id="202" ext-relay-address="03"/>/>
+		<panic-alarm-mapping id="12"  address="12" board-id="01" alarm-panel-id="111" alarm-light-address="12"/>
+ 	</panic-alarm-mappings> 	
+</msr-panicalarm-tcpip-configuration>

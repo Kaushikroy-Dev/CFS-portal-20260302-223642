@@ -1,0 +1,174 @@
+<ir-blaster-configuration>
+	
+	<command-mappings>
+		<!-- Start Of AC Keys-->
+		<command key="AC_ON"           value="ac.key.on" />
+        <command key="AC_OFF"          value="ac.key.off" />
+		<command key="AC_POWER_TOGGLE" value="ac.key.power.toggle" />        
+        <command key="AC_TEMP_INC"     value="ac.key.temp.inc" />
+        <command key="AC_TEMP_DEC"     value="ac.key.temp.dec" />
+        		
+        <command key="AC_TEMP_16"      value="ac.key.temp.16" />
+        <command key="AC_TEMP_17"      value="ac.key.temp.17" />
+        <command key="AC_TEMP_18"      value="ac.key.temp.18" />
+        <command key="AC_TEMP_19"      value="ac.key.temp.19" />
+        <command key="AC_TEMP_20"      value="ac.key.temp.20" />
+        <command key="AC_TEMP_21"      value="ac.key.temp.21" />
+        <command key="AC_TEMP_22"      value="ac.key.temp.22" />
+        <command key="AC_TEMP_23"      value="ac.key.temp.23" />
+        <command key="AC_TEMP_24"      value="ac.key.temp.24" />        
+        <command key="AC_TEMP_25"      value="ac.key.temp.25" />
+        <command key="AC_TEMP_26"      value="ac.key.temp.26" />
+        <command key="AC_TEMP_27"      value="ac.key.temp.27" />
+        <command key="AC_TEMP_28"      value="ac.key.temp.28" />
+        <command key="AC_TEMP_29"      value="ac.key.temp.29" />
+        <command key="AC_TEMP_30"      value="ac.key.temp.30" />        
+        	
+        <!-- End Of AC Keys-->       
+         
+        <!-- Start Of Tv Keys-->	
+        <command key="TV_ON"          value="tv.key.on"  />
+        <command key="TV_OFF"         value="tv.key.off" />
+		        
+        <command key="TV_VOL_UP"      value="tv.key.vol+" />
+        <command key="TV_VOL_DOWN"    value="tv.key.vol-" />
+        <command key="TV_VOL_MUTE"    value="tv.key.mute" />
+        	        
+        <command key="TV_CH_UP"       value="tv.key.ch+" />
+        <command key="TV_CH_DOWN"     value="tv.key.ch-" />
+ 	
+        <command key="TV_SOURCE"      value="tv.key.source" />
+        <command key="TV_PLAY"        value="tv.key.play" />
+        <command key="TV_PAUSE"       value="tv.key.pause" />
+        <command key="TV_STOP"        value="tv.key.stop" />
+        <command key="TV_REWIND"      value="tv.key.rewind" />
+        <command key="TV_FASTFOWARD"  value="tv.key.fastfoward" />         
+         
+        <command key="TV_ARROW_UP"    value="tv.key.arrow.up" />
+        <command key="TV_ARROW_DOWN"  value="tv.key.arrow.down" />
+        <command key="TV_ARROW_LEFT"  value="tv.key.arrow.left" />
+        <command key="TV_ARROW_RIGHT" value="tv.key.arrow.right" />
+        <command key="TV_OK"          value="tv.key.ok" /> 
+        
+        <command key="TV_MENU" 		  value="tv.key.menu"/>
+        <command key="TV_BACK" 		  value="tv.key.back"/>               
+        
+		<command key="TV_RED"         value="tv.key.red" />
+        <command key="TV_GREEN"       value="tv.key.green" />
+        <command key="TV_BLUE"        value="tv.key.blue" />
+        <command key="TV_YELLOW"      value="tv.key.yellow" />               
+        
+        <!-- End Of Tv Keys-->	
+        
+        <!-- Start Of DTH Keys-->
+        <command key="DTH_MENU"        value="dth.key.menu"  />
+        <command key="DTH_OK"          value="dth.key.ok"  />
+        <command key="DTH_BACK"        value="dth.key.back"  />
+        
+        <command key="DTH_ARROW_UP"    value="dth.key.arrow.up" />
+        <command key="DTH_ARROW_DOWN"  value="dth.key.arrow.down" />
+        <command key="DTH_ARROW_LEFT"  value="dth.key.arrow.left" />
+        <command key="DTH_ARROW_RIGHT" value="dth.key.arrow.right" />
+        
+        <command key="DTH_CH_UP"       value="dth.key.ch+" />
+        <command key="DTH_CH_DOWN"     value="dth.key.ch-" />
+        
+        <command key="DTH_PLAY"        value="dth.key.play" />
+        <command key="DTH_PAUSE"       value="dth.key.pause" />
+        <command key="DTH_STOP"        value="dth.key.stop" />
+        <command key="DTH_REWIND"      value="dth.key.rewind" />
+        <command key="DTH_FASTFOWARD"  value="dth.key.fastfoward" /> 
+        
+        <command key="DTH_RECORD"      value="dth.key.record" />
+        <command key="DTH_MYFILES"     value="dth.key.myfiles" />
+        <command key="DTH_GUIDE"       value="dth.key.guide" />
+        
+        <command key="DTH_VOL_UP"      value="dth.key.vol+" />
+        <command key="DTH_VOL_DOWN"    value="dth.key.vol-" />
+        <command key="DTH_VOL_MUTE"    value="dth.key.mute" />
+        
+        <command key="DTH_RED"         value="dth.key.red" />
+        <command key="DTH_GREEN"       value="dth.key.green" />
+        <command key="DTH_BLUE"        value="dth.key.blue" />
+        <command key="DTH_YELLOW"      value="dth.key.yellow" />
+        
+        <command key="DTH_ONE"         value="dth.key.1" />
+        <command key="DTH_TWO"         value="dth.key.2" />
+        <command key="DTH_THREE"       value="dth.key.3" />
+        <command key="DTH_FOUR"        value="dth.key.4" />
+        <command key="DTH_FIVE"        value="dth.key.5" />
+        <command key="DTH_SIX"         value="dth.key.6" />
+        <command key="DTH_SEVEN"       value="dth.key.7" />
+        <command key="DTH_EIGHT"       value="dth.key.8" />
+        <command key="DTH_NINE"        value="dth.key.9" />
+        <command key="DTH_ZERO"        value="dth.key.0" />
+        <!-- End Of DTH Keys-->
+        
+        <!-- GC Fan Start -->
+        <command key="FAN_OFF"     		value="fan.key.off"/>
+        <command key="FAN_LOW"     		value="fan.key.low"/>
+        <command key="FAN_MID"     		value="fan.key.mid"/>
+        <command key="FAN_MIDHIGH"     	value="fan.key.midhigh"/>
+        <command key="FAN_HIGH"     	value="fan.key.high"/>
+        <command key="FAN_HIGHHIGH"     value="fan.key.highhigh"/>
+        <!-- GC Fan End -->
+        		       
+	</command-mappings>
+
+	
+	<component-types>
+		<component-type id="101" name="Dth" appliance-type="Player">
+		    <resource-path>/usr/local/smartler/config/irresource/dth_dishtv_gc.properties</resource-path>
+		</component-type>
+	</component-types>
+	<ir-blasters>
+		<!-- Living Room -->
+			<!-- DTH -->
+		<global-cache connector="1" id="202" name="GC 1" ip="192.168.82.151" port="4998"/>
+			<!-- TV -->
+		<global-cache connector="2" id="201" name="GC 1" ip="192.168.82.151" port="4998"/>
+		
+		<!-- Entertainment -->
+			<!-- DTH -->
+		<global-cache connector="1" id="204" name="GC 2" ip="192.168.82.152" port="4998"/>
+			<!-- TV -->
+		<global-cache connector="2" id="203" name="GC 2" ip="192.168.82.152" port="4998"/>
+		
+		<!-- Guest Bed Room -->
+			<!-- DTH -->
+		<global-cache connector="1" id="206" name="GC 3" ip="192.168.82.153" port="4998"/>
+			<!-- TV -->
+		<global-cache connector="2" id="205" name="GC 3" ip="192.168.82.153" port="4998"/>
+		
+		<!-- Master Bed Room -->
+			<!-- DTH -->
+		<global-cache connector="1" id="208" name="GC 4" ip="192.168.82.150" port="4998"/>
+			<!-- TV -->
+		<global-cache connector="2" id="207" name="GC 4" ip="192.168.82.150" port="4998"/>
+	</ir-blasters>	
+	<components>
+		<!-- Living Room -->
+			<!-- DTH -->
+		<component id="84" ir-blaster-id="202" component-type-id="101"/>
+			<!-- TV -->
+		<component id="59" ir-blaster-id="201" component-type-id="101"/>
+		
+		<!-- Entertainment -->		
+			<!-- DTH -->
+		<component id="83" ir-blaster-id="204" component-type-id="101"/>
+			<!-- TV -->
+		<component id="42" ir-blaster-id="203" component-type-id="101"/>
+		
+		<!-- Guest Bed Room -->
+			<!-- DTH -->
+		<component id="81" ir-blaster-id="206" component-type-id="101"/>
+			<!-- TV -->
+		<component id="27" ir-blaster-id="205" component-type-id="101"/>
+		
+		<!-- Master Bed Room -->		
+			<!-- DTH -->
+		<component id="82" ir-blaster-id="208" component-type-id="101"/>
+			<!-- TV -->
+		<component id="17" ir-blaster-id="207" component-type-id="101"/>
+	</components>	
+</ir-blaster-configuration>

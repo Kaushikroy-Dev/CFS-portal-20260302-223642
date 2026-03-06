@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<smart-switch-configuration connection-availability-check-interval-sec="10">			<!--
+	For Smartswitch connection -->
+	<switch-boards>
+		<board id="05" port="8899" ip="192.168.82.201" switch-count="1" />
+		<board id="02" port="8899" ip="192.168.82.92" switch-count="4" />
+	</switch-boards>
+
+	<lights-mappings>
+
+		<light id="10201" address="01" board-id="02" />
+		<light id="10202" address="02" board-id="02" />
+		<light id="10203" address="03" board-id="02" />
+		<light id="10204" address="04" board-id="02" />
+	</lights-mappings>
+
+	<door-mappings lock-interval-sec="8">
+		<door id="10221" address="04" board-id="05" />
+	</door-mappings>
+
+	<drapes-mappings>
+		<drape id="10231" open-address="06" close-address="07" board-id="02" />
+		<drape id="10232" open-address="08" close-address="09" board-id="02" />
+	</drapes-mappings>
+
+	<service-mappings>
+		<service id="DND" address="01" board-id="04" />
+		<service id="DND" address="01" board-id="05" />
+		<service id="MUR" address="02" board-id="05" />
+		<service id="DOORBELL" address="03" board-id="05" />
+		<service id="IGNORE-BELL" address="06" board-id="05"
+			ignorebell-blinking-counter="10"
+			ignorebell-blinking-in-millisec="600" />
+	</service-mappings>
+	<scenes>
+		<scene id="102996">
+			<operation id="10201" name="OFF" />
+			<operation id="10202" name="ON" />
+			<operation id="10203" name="OFF" />
+			<operation id="10204" name="ON" />
+		</scene>
+		<scene id="102997">
+			<operation id="10201" name="ON" />
+			<operation id="10202" name="OFF" />
+			<operation id="10203" name="ON" />
+			<operation id="10204" name="OFF" />
+		</scene>
+
+		<scene id="102998">
+			<operation id="10201" name="ON" />
+			<operation id="10202" name="ON" />
+			<operation id="10203" name="ON" />
+			<operation id="10204" name="ON" />
+		</scene>
+		<scene id="102999">
+			<operation id="10201" name="OFF" />
+			<operation id="10202" name="OFF" />
+			<operation id="10203" name="OFF" />
+			<operation id="10204" name="OFF" />
+		</scene>
+	</scenes>
+
+	<key-card-mappings>
+		<key-card-mapping id="102201" address="05" board-id="05">
+			<key-card operation="ON">
+				<multi-operation id="102101" />
+			</key-card>
+			<key-card operation="OFF">
+				<multi-operation id="102102" />
+			</key-card>
+		</key-card-mapping>
+	</key-card-mappings>
+
+</smart-switch-configuration>
